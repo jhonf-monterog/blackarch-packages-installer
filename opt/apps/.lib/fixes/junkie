@@ -1,0 +1,4 @@
+archive guile2.0-2.0.14-6-x86_64 720231e81eeefc24539d39d4f60ca03f65d83b854bed86457ee76a819204f5ec
+archive guile2.0-2.0.14-6-x86_64 720231e81eeefc24539d39d4f60ca03f65d83b854bed86457ee76a819204f5ec zst 'usr/share/guile/*'
+archive guile2.0-2.0.14-6-x86_64 720231e81eeefc24539d39d4f60ca03f65d83b854bed86457ee76a819204f5ec zst 'usr/lib/guile/*'
+archive libunistring-1.1-1-x86_64 0699f26b9f319b6785ce451916cc8b87df89dfb3f832bd910d68fdaf6a67c754

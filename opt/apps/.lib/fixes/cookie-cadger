@@ -1,0 +1,2 @@
+# it does not work with a newer Java
+launch cookie-cadger /usr/share/cookie-cadger /usr/lib/jvm/java-8-openjdk/jre/bin/java -jar CookieCadger-1.08.jar

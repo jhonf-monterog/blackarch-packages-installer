@@ -1,0 +1,2 @@
+# Python only accepts (?i) at the start
+sed -i 's/(?i)//; s/re\.compile(x)/re.compile(x, re.IGNORECASE)/' /usr/share/sleuthql/settings.py

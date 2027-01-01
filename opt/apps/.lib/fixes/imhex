@@ -1,0 +1,2 @@
+# the package has its library with another name
+ln -s "$(find /usr -name libimhex.so | head -1)" /usr/lib/libimhex.so.1.39.0.WIP

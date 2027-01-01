@@ -1,0 +1,2 @@
+old_venv /usr/share/passgan 3.10 2023-04-30 tensorflow-cpu matplotlib numpy
+launch passgan /usr/share/passgan venv/bin/python passgan.py

@@ -1,0 +1,2 @@
+# it uses rtlsdr_set_dithering, which the current version does not have
+archive rtl-sdr-1:0.8.0-6-x86_64 400a1f21815408c0938f001b79cf2ef7f0ce1fe401b9ff9d8fd339903b52d1da

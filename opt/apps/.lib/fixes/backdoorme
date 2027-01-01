@@ -1,0 +1,2 @@
+# without a network it does not know its address, and it does not open
+sed -i 's/^        self.get_local_ip()$/        self.localIP = "127.0.0.1"\n        self.get_local_ip()/' /usr/share/backdoorme/master.py

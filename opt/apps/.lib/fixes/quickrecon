@@ -1,0 +1,1 @@
+sed --in-place 's/self.move(position)/self.move(position.toPoint())/' /usr/share/quickrecon/quickrecon_gui.pyw

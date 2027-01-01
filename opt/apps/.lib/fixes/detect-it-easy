@@ -1,0 +1,5 @@
+# it brings some functions of its own zlib, and libpng mixes them with those of the zlib of the
+# system and closes the program: with another name, each one uses its own
+for name in crc32 deflate{,End,Init_,Init2_} inflate{,End,Init_,Init2_,SetDictionary}; do echo "$name die_$name"; done > /tmp/names
+patchelf --rename-dynamic-symbols /tmp/names /opt/detect-it-easy/die
+rm /tmp/names

@@ -1,0 +1,4 @@
+# nokogiri 1.5.5 does not compile any more
+sed -i "s/, *'1.5.5'//" /usr/share/smbexec/Gemfile
+old_ruby /usr/share/smbexec
+gemfile /usr/share/smbexec

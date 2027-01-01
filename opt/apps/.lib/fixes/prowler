@@ -1,0 +1,6 @@
+launch prowler /usr/share/prowler python3 prowler-cli.py
+# the versions that it asks for are not for the current Python
+cd /usr/share/prowler
+touch README.md
+sed -i -E '/^dependencies = /,/^\]/s/(==|~=|<|>)[^";]*//' pyproject.toml
+pypi --ignore-requires-python .

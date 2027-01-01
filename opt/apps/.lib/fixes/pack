@@ -1,0 +1,4 @@
+# its copy of the library is for an old version of enchant
+rm -r /usr/lib/python2.7/pack/enchant
+sed -i 's/from pack import enchant/import enchant/' /usr/bin/rulegen
+pypi2 --pre pyenchant==3.0.0a1

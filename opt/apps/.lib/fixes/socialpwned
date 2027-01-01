@@ -1,0 +1,3 @@
+sed -i 's/^    from ImageUtils import/    from .ImageUtils import/' /usr/share/socialpwned/lib/InstagramAPI/InstagramAPI.py
+pypi --force-reinstall --no-deps blinker==1.7.0
+pypi setuptools==80.10.2

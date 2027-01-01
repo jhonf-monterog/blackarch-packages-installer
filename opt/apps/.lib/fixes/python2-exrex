@@ -1,0 +1,3 @@
+to_python3 exrex2
+pypi exrex==0.14.0
+pypi setuptools==80.10.2

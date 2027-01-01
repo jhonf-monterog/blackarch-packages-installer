@@ -1,0 +1,5 @@
+# its package lacks its own module
+for file in __init__:1632a4b9971278d0b8454da21143f387c2bb413cbb9cd2517ef5009dafc7f884 \
+  cli:255cbbab88ff72f586acc1328b5dd8ae1b777005b5a04c850e5da17676628cbd; do
+  download "https://raw.githubusercontent.com/CroweCybersecurity/ad-ldap-enum/caee43d/adldapenum/${file%:*}.py" "${file#*:}" "$site/adldapenum/${file%:*}.py"
+done

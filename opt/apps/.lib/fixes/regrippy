@@ -1,0 +1,4 @@
+pypi --force-reinstall --no-deps regrippy==2.0.0
+pypi setuptools==80.10.2
+# each command looks for the plugin of its name, that BlackArch changed: reg_run is reg-run
+sed -i "s/^    sys\.argv\[0\] = .*/    sys.argv[0] = '\/usr\/bin\/' + sys.argv[0].split('\/')[-1].replace('-', '_')/" /usr/bin/reg-*

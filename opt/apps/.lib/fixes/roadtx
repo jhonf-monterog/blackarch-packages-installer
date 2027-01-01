@@ -1,0 +1,2 @@
+pypi --force-reinstall --no-deps blinker==1.7.0
+pypi signxml==5.6.1

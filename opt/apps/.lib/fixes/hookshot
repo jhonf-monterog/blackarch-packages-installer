@@ -1,0 +1,2 @@
+# an error of its code: a line is broken in three
+sed -i '/^        sub$/{N;N;s/sub\n\nproc_return/subproc_return/}' /usr/share/hookshot/webwork.py

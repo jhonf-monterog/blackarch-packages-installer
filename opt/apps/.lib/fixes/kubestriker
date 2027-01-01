@@ -1,0 +1,4 @@
+sed --in-place '/^figlet==/d' /usr/share/kubestriker/requirements.txt   # nobody publishes it now, and it does not use it
+# selectmenu needs prompt-toolkit already there to install
+old_venv /usr/share/kubestriker 3.8 2021-06-01 setuptools wheel prompt-toolkit==1.0.15
+uv pip install --quiet --python /usr/share/kubestriker/venv/bin/python --exclude-newer 2021-06-01 --no-build-isolation -r /usr/share/kubestriker/requirements.txt

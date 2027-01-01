@@ -1,0 +1,3 @@
+# "async" is a reserved word since Python 3.7
+grep -rlZ 'asyncio\.async(' /usr/share/harness | xargs -0 sed -i 's/asyncio\.async(/asyncio.ensure_future(/'
+old_python

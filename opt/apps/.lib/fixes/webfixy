@@ -1,0 +1,2 @@
+old_python
+pypi --force-reinstall --no-deps demjson==1.6

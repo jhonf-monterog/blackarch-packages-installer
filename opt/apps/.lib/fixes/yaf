@@ -1,0 +1,5 @@
+# it was built with version 2 of libfixbuf, and BlackArch only has version 3: the one of Ubuntu
+download "https://old-releases.ubuntu.com/ubuntu/pool/universe/libf/libfixbuf/libfixbuf9_2.4.1+ds-2_amd64.deb" \
+  34a8056ff8b7d4d605b59599c8bec9490efe2d26dd0f55919ecf3833462c8807 /tmp/libfixbuf.deb
+bsdtar --extract --to-stdout --file /tmp/libfixbuf.deb 'data.tar.*' | bsdtar --extract --file - --directory /usr/lib --strip-components 4 '*/libfixbuf.so.*'
+rm /tmp/libfixbuf.deb

@@ -1,0 +1,6 @@
+#!/bin/bash
+#
+# curl, for strap.sh too: the BlackArch servers have momentary cuts. It tries again for about a
+# minute and says why it failed; strap.sh stops at the first failure and hides the reason.
+
+exec /usr/bin/curl --show-error --retry 6 --retry-all-errors --connect-timeout 15 --speed-time 30 "$@"

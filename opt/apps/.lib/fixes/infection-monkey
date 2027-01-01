@@ -1,0 +1,7 @@
+# its libraries, those of its Pipfile: its package does not declare them all
+old_venv /usr/share/infection-monkey 3.11 2024-10-01 ifaddr ipaddress odict==1.7.0 psutil requests urllib3 pypubsub 'pydantic==2.5.*' egg-timer \
+  cryptography serpentarium jsonschema semver==2.13.0 email-validator monkey-types monkeyevents monkeytoolbox monkey-agentpluginapi \
+  bcrypt boto3 dpath gevent ring Flask-RESTful Flask==2.2.5 Flask-Limiter 'Werkzeug==2.*' pyaescrypt python-dateutil cffi readerwriterlock pymongo \
+  semantic-version pyyaml flask-security-too flask-mongoengine bleach ophidian setuptools
+launch infection-monkey /usr/share/infection-monkey/monkey ../venv/bin/python infection_monkey.py
+launch monkey-island /usr/share/infection-monkey/monkey ../venv/bin/python monkey_island.py

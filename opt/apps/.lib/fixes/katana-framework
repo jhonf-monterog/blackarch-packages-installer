@@ -1,0 +1,2 @@
+# its libusb1 is not where it looks for it
+sed -i 's|^exec |export PYTHONPATH=/usr/share/katana-framework/lib/libusb1\nexec |' /usr/bin/katana-framework-ktf*

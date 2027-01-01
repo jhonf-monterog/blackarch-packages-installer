@@ -1,0 +1,8 @@
+pypi zombie-imp==0.0.4
+pypi --force-reinstall --no-deps wfuzz==2.3.4
+old_python
+# its window is in the code of this version, but not in PyPI, and it looks for its parts where they are not
+download https://codeload.github.com/xmendez/wfuzz/tar.gz/dd57f05 1d3748dfb1993aa0aa84f846c8e4a056f4ec70b1d4f92ad85bd7f655834a73a4 /tmp/wfuzz.tar.gz
+bsdtar --extract --file /tmp/wfuzz.tar.gz --directory "$site" --strip-components 2 '*/src/wfuzz/ui/gui'
+sed --in-place 's/^from \.\(ui\|facade\)/from wfuzz.\1/' "$site/wfuzz/ui/gui/controller.py"
+rm /tmp/wfuzz.tar.gz

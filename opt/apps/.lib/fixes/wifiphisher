@@ -1,0 +1,4 @@
+# it is for Python 3, and BlackArch only has roguehostapd for Python 2: its code works with both
+cp --recursive "$site2/roguehostapd" "$site/"
+find "$site/roguehostapd" -name '*.pyo' -delete
+old_python

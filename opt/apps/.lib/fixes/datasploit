@@ -1,0 +1,2 @@
+launch datasploit /usr/share/datasploit python3 datasploit.py
+pypi termcolor==3.4.0 configobj==5.0.9 tldextract==5.4.0 validators==0.36.0 email_validator==2.4.0

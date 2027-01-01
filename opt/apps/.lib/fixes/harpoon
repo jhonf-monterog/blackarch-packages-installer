@@ -1,0 +1,6 @@
+venv /usr/share/harpoon
+launch harpoon /usr/share/harpoon PYTHONPATH=. venv/bin/python harpoon/main.py
+# the library of this service is not published, and the one of the other changed a name
+rm /usr/share/harpoon/harpoon/commands/zetalyticsc.py
+sed -i 's/telethon.errors.rpc_error_list/telethon.errors.rpcerrorlist/' /usr/share/harpoon/harpoon/commands/telegram.py
+pypi threatminer==1.0 greynoise==3.2.2 consolemd==0.5.1 pyhashlookup==1.2.8 pysecuritytrails==0.1.3

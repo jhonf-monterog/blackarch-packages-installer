@@ -1,0 +1,2 @@
+# its libraries are in a folder where they are not looked for
+ln -s /usr/share/zeek/lib/lib*.so* /usr/lib/

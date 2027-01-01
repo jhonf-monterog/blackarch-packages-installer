@@ -1,0 +1,3 @@
+# the package lacks the program that creates its database
+download https://raw.githubusercontent.com/MobSF/Mobile-Security-Framework-MobSF/26909d3/manage.py \
+  f44d7f502b22cfd6454d0cf81b2a4f07edaea2ee9d19907e694773080ca9907a "$(echo /usr/share/mobsf/venv/lib/python3*/site-packages)/manage.py"

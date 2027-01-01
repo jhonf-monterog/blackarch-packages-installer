@@ -1,0 +1,2 @@
+venv /usr/share/sprayingtoolkit
+pypi imapclient==5.0.0

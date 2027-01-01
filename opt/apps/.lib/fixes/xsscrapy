@@ -1,0 +1,2 @@
+venv2 /usr/share/xsscrapy
+pypi2 scrapy==1.8.4

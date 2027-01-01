@@ -1,0 +1,2 @@
+# it is a program, not a script of Python
+launch bletchley-nextrand /usr/share/bletchley/lib ./bletchley-nextrand

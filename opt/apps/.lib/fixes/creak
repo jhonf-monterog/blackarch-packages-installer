@@ -1,0 +1,2 @@
+# an error of its code
+sed -i 's/^        continue$/        return None/' /usr/share/creak/creak/utils.py

@@ -1,0 +1,3 @@
+(cd /usr/bin && to_python3 frida*2)
+pypi frida-tools==11.0.0 frida==15.2.2
+pypi setuptools==80.10.2

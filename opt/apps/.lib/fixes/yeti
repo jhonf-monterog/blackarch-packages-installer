@@ -1,0 +1,4 @@
+launch yeti /usr/share/yeti python3 -m yetictl.cli
+pypi python-arango==8.4.0 pydantic==2.14.4 idstools==0.6.5 plyara==2.2.8 minijinja==3.1.0
+# each computer has its own key
+sed "s/^# SECRET_KEY = .*/SECRET_KEY = $(openssl rand -hex 32)/; s/^# ALGORITHM/ALGORITHM/; s/^# ACCESS_TOKEN/ACCESS_TOKEN/; s/^# BROWSER_TOKEN/BROWSER_TOKEN/" /usr/share/yeti/yeti.conf.sample > /usr/share/yeti/yeti.conf

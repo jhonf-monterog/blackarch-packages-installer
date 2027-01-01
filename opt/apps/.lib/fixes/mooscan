@@ -1,0 +1,2 @@
+# yaml.load needs to be told how to read
+sed -i 's/yaml\.load(/yaml.safe_load(/' /usr/share/mooscan/lib/core/ConfigHandler.py

@@ -1,0 +1,14 @@
+# its package does not install its libraries, and it asks for a newer Ruby but works with this one
+cd /usr/share/dradis-ce
+sed --in-place "/^ruby '/d" Gemfile
+sed --in-place '/^RUBY VERSION/,/^$/d' Gemfile.lock
+bundle config set --local path vendor/bundle
+bundle config set --local without test 2> /dev/null
+bundle config set --local build.nokogiri --use-system-libraries
+bundle install --quiet
+# where sassc looks for its library
+cp vendor/bundle/ruby/*/extensions/*/*/sassc-[0-9]*/sassc/libsass.so vendor/bundle/ruby/*/gems/sassc-[0-9]*/lib/sassc/
+# its database, as its bin/setup does
+mkdir --parents templates storage tmp/pids log
+bin/rails db:prepare > /dev/null 2>&1
+chmod --recursive a+rwX db log storage templates tmp config/credentials

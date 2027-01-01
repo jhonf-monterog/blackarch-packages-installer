@@ -1,0 +1,28 @@
+# Pages of the list of tools that are not the ones of the packages, because the project moved or its
+# page no longer exists. Columns, separated by tabs:
+#   package
+#   page (- for the recipe of the package in BlackArch, when the project has no page left)
+angr-py2	https://github.com/angr/angr
+arachni	https://github.com/Arachni/arachni
+archivebox	https://github.com/ArchiveBox/ArchiveBox
+bandicoot	https://github.com/computationalprivacy/bandicoot
+boopsuite	-
+casefile	-
+cudahashcat	https://hashcat.net/hashcat
+dradis-ce	https://github.com/dradis/dradis-ce
+dripcap	-
+fakenet-ng	https://github.com/mandiant/flare-fakenet-ng
+gerix-wifi-cracker	https://github.com/TigerSecurity/gerix-wifi-cracker
+ghost-py	https://github.com/jeanphix/Ghost.py
+hashcat	https://github.com/hashcat/hashcat
+ipba2	https://github.com/PicciMario/iPhone-Backup-Analyzer-2
+john	https://github.com/openwall/john
+metasploit	https://github.com/rapid7/metasploit-framework
+multitun	-
+rex	https://github.com/angr/rex
+tinfoleak2	https://github.com/vaguileradiaz/tinfoleak
+tls-attacker	https://github.com/tls-attacker/TLS-Attacker
+ufo-wardriving	https://sourceforge.net/projects/ufowardriving
+webshag	-
+xwaf	https://github.com/3xp10it/xwaf
+yasca	https://github.com/scovetta/yasca

@@ -1,0 +1,5 @@
+# its library is for Python 3, in the folder of Python 2
+cp -R "$site2"/bmap_tools-*.egg-info "$site2"/bmaptools "$site"/
+to_python3 bmaptool
+pypi setuptools==80.10.2
+pypi six==1.17.0

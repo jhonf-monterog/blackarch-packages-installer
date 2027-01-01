@@ -1,0 +1,4 @@
+# since PHP 8, a comment cannot begin with "#["
+sed -i -E 's/^(\s*)#\[/\1# [/' /usr/bin/inurlbr
+# and closing a connection that was not opened is an error
+sed -i -E '/^function __ircQuit/,/^}/s/^(\s*)(fwrite|fclose)\((\$[^,)]*)/\1if (is_resource(\3)) \2(\3/' /usr/bin/inurlbr

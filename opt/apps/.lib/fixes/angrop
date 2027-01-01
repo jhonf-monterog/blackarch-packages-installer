@@ -1,0 +1,1 @@
+grep -rlZ '^from angr import claripy' "$site"/angrop | xargs -0 sed -i 's/^from angr import claripy/import claripy/'

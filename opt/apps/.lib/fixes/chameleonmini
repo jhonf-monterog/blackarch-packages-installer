@@ -1,0 +1,3 @@
+launch chamlog /usr/share/chameleonmini/Software/ChamTool python3 chamlog.py
+launch chamtool /usr/share/chameleonmini/Software/ChamTool python3 chamtool.py
+pypi crcmod==1.7

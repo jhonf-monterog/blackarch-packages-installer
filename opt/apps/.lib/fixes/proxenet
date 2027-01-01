@@ -1,0 +1,3 @@
+ln -s /usr/lib/perl5/*/core_perl/CORE/libperl.so /usr/lib/libperl.so
+archive ruby-2.7.2-1-x86_64 26857ab9affa33c7f0cf14a8c4d516f09ffef857fbe2a645c007cfe788a04d3f
+archive mbedtls-2.16.7-1-x86_64 75fc16844eb9cc057036d5423c71aaee4e6d274177664fee274547b05205ccc2

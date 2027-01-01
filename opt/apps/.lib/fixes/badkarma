@@ -1,0 +1,4 @@
+# the map used another version of libsoup than the browser, and both cannot be in one program
+archive osm-gps-map-1.2.0-1-x86_64 e5bbe02871596c69d875aa09417d732c06de17bd97cf4d7503a4d9059c377a71
+archive woff2-1.0.2-7-x86_64 49679d0375b2cd13677b5757073e167e54a82e4e01e4b588f55f13a0c1bfbe57
+archive libjxl-0.12.0-1-x86_64 a4e0f65e8ba3a2da1cc348aad4f7f8aee1b504b824a64838fb3d9b2f75cc9449

@@ -1,0 +1,3 @@
+# it asks for a JDK, and copies this file of it to its own directory
+cp /usr/lib/jvm/java-8-openjdk/lib/tools.jar /usr/share/javasnoop/lib/
+launch javasnoop /usr/share/javasnoop JAVA_HOME=/usr/lib/jvm/java-8-openjdk bash startup.sh

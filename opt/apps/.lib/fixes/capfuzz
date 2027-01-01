@@ -1,0 +1,3 @@
+old_venv /usr/share/capfuzz 3.8 2019-12-31 'mitmproxy<5' requests setuptools
+cp --recursive "$site"/capfuzz* /usr/share/capfuzz/venv/lib/python3.8/site-packages/
+sed --in-place '1s|.*|#!/usr/share/capfuzz/venv/bin/python|' /usr/bin/capfuzz

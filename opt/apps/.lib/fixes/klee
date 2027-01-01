@@ -1,0 +1,2 @@
+archive llvm10-libs-10.0.1-9-x86_64 0b9578a7ac9e8ed2f8bea5463454ce44bb54bafbb185078afb0b96c3fc65e50a zst 'usr/lib/libLLVM*'
+archive z3-4.8.17-1-x86_64 ad30a55289e1be48be09615966d2ef23aab787a221cd2b2354dce2bc45c49a0a

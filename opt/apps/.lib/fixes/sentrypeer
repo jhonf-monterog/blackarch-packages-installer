@@ -1,0 +1,2 @@
+# the same library, a later version
+ln -s libopendht-c.so.4 /usr/lib/libopendht-c.so.2

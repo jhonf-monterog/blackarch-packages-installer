@@ -1,0 +1,3 @@
+pypi --force-reinstall --no-deps cssutils==2.11.1
+pypi setuptools==80.10.2
+old_python

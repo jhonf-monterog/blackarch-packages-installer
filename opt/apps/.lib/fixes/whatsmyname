@@ -1,0 +1,5 @@
+# its package lacks the program, which the project removed: the last one there was
+download https://codeload.github.com/WebBreacher/WhatsMyName/tar.gz/c71765a 9edcf51a565c17a0f315957bedff6538e775c9241b914d46afc4ac8098450392 /tmp/wmn.tar.gz
+bsdtar --extract --file /tmp/wmn.tar.gz --directory /usr/share/whatsmyname --strip-components 1 '*/whats_my_name.py' '*/whatsmyname'
+rm /tmp/wmn.tar.gz
+pypi --ignore-installed pydantic==1.10.26

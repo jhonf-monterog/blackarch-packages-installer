@@ -1,0 +1,13 @@
+#!/bin/sh
+# written by blackarch-packages-installer. In a terminal, "pacman -S PACKAGE" says that an
+# isolated tool of the BlackArch menu is not installed with pacman before asking for
+# confirmation: the hook blackarch-isolated-tools.hook also stops it, but after the question.
+# Everything else goes straight to pacman, also if this check fails. It can be deleted.
+if [ -t 0 ]; then
+  case " $*" in
+    *" -"*S*|*" --sync"*)
+      python3 -I /opt/apps/.lib/env ask "$@" 2>/dev/null
+      [ $? -ne 3 ] || exit 1 ;;
+  esac
+fi
+exec /usr/bin/pacman "$@"

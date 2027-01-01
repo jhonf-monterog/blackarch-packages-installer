@@ -1,0 +1,6 @@
+# the sensor is a compiled program since version 3, and the package does not bring it
+download https://github.com/stamparm/maltrail/releases/download/3.7/maltrail-sensor-3.7-x86_64-unknown-linux-gnu.tar.gz \
+  2a8820e3ace5d657a4d44d803244a104d27803f2719f5e2f0dbd063c64f6ce90 /tmp/sensor.tar.gz
+bsdtar --extract --file /tmp/sensor.tar.gz --directory /usr/share/maltrail --strip-components 1 '*/maltrail-sensor'
+rm /tmp/sensor.tar.gz
+launch maltrail-sensor /usr/share/maltrail ./maltrail-sensor

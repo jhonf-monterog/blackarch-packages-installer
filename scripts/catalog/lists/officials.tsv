@@ -1,0 +1,184 @@
+# Tools BlackArch counts as its own (dependencies of blackarch-officials) that are
+# in the Arch repositories, without a BlackArch group. Categories come from the old
+# BlackArch menu; the ones marked with * were assigned by hand because that menu
+# did not have them.
+# package	categories
+afl++	fuzzer
+afpfs-ng	misc networking
+aircrack-ng	wireless
+argon2	crypto defensive
+arp-scan	fingerprint networking scanner
+atftp	networking
+bandit	code-audit *
+batctl	wireless
+bettercap	networking sniffer
+bind	networking recon
+binwalk	firmware forensic *
+bully	cracker wireless
+cadaver	networking
+capstone	disassembler reversing
+cfr	decompiler
+checksec	automation scanner
+chntpw	cracker forensic
+corkscrew	networking proxy tunnel
+cowpatty	cracker wireless
+cppcheck	code-audit
+crosstool-ng	misc
+darkstat	networking sniffer
+ddrescue	forensic
+distorm	disassembler *
+dive	scanner
+dscanner	code-audit
+dsniff	networking sniffer
+elfkickers	binary
+elfutils	binary
+etherape	networking sniffer
+ettercap	networking sniffer
+evilginx	social
+exploitdb	exploitation *
+fcrackzip	cracker *
+findomain	recon
+flawfinder	code-audit
+foremost	forensic
+fping	networking recon scanner
+freeipmi	networking
+freeradius	wireless
+gdb	debugger
+geoip	recon *
+ghidra	debugger disassembler reversing
+gitleaks	recon
+gnuradio	radio *
+gobuster	scanner webapp
+gqrx	wireless
+gsocket	networking
+hackrf	radio
+hashcat	cracker *
+hashcat-utils	misc
+hcxdumptool	sniffer wireless
+hcxkeys	crypto
+hcxtools	wireless
+hexyl	misc
+hping	networking
+httping	networking recon
+httptunnel	tunnel
+httrack	misc
+hydra	cracker
+i2pd	networking
+iaito	debugger decompiler disassembler reversing
+iodine	tunnel
+ipmitool	networking
+iputils	networking
+jad	reversing
+jadx	code-audit decompiler disassembler mobile reversing
+jhead	defensive
+john	cracker
+kismet	sniffer wireless
+libpst	misc
+limesuite	radio *
+lldb	binary debugger reversing
+lorcon	wireless *
+ltrace	binary
+lynis	scanner
+macchanger	misc networking
+masscan	scanner
+mat2	defensive misc
+mdk4	exploitation fuzzer wireless
+medusa	cracker
+metasploit	exploitation fuzzer networking recon scanner
+mfoc	cracker wireless
+mitmproxy	exploitation proxy
+mtr	networking
+multimon-ng	radio
+mvt	forensic mobile *
+nbtscan	scanner
+ncrack	cracker
+netsniff-ng	sniffer
+ngrep	networking
+nikto	fuzzer scanner webapp
+nmap	scanner
+onionshare	networking *
+open-iscsi	misc
+openscap	automation defensive scanner
+p0f	fingerprint sniffer
+packer	binary
+packeth	networking
+pdfcrack	cracker
+peda	debugger *
+perl-image-exiftool	forensic *
+pixiewps	cracker wireless *
+proxmark3	radio recon scanner
+proxychains-ng	proxy
+proxytunnel	proxy tunnel
+ptunnel	networking tunnel
+pwndbg	debugger *
+python-jsbeautifier	reversing webapp
+python-ldapdomaindump	networking scanner
+python-pwntools	exploitation *
+python-shodan	automation recon scanner
+qflipper	hardware *
+r2ghidra	debugger decompiler disassembler reversing
+radamsa	fuzzer
+radare2	debugger decompiler disassembler reversing
+rarcrack	cracker
+reaver	cracker wireless *
+rfdump	wireless
+rizin	debugger disassembler reversing *
+rkhunter	defensive forensic
+ropgadget	exploitation
+ropper	binary exploitation
+routersploit	exploitation
+rustscan	scanner
+rz-cutter	debugger decompiler disassembler reversing
+scanmem	reversing
+scapy	networking *
+scrapy	recon *
+shellcheck	code-audit
+siege	dos
+sleuthkit	forensic
+slowhttptest	dos
+smali	disassembler hardware
+sniffglue	sniffer
+socat	networking
+spiped	crypto networking
+splint	code-audit
+sqlmap	exploitation fuzzer webapp
+ssdeep	crypto
+ssh-audit	scanner *
+sshtunnel	tunnel *
+sshuttle	tunnel *
+sslh	networking
+sslscan	crypto scanner
+strace	binary
+stunnel	networking tunnel
+swaks	networking
+sysdig	scanner
+tcpdump	networking sniffer
+tcpflow	networking sniffer
+tcpreplay	networking
+testdisk	forensic
+testssl.sh	crypto scanner
+thc-ipv6	dos networking recon scanner spoof
+tinc	networking
+tinyproxy	proxy
+tor	networking proxy tunnel
+torsocks	proxy
+traceroute	recon
+trivy	scanner
+udp2raw	networking tunnel
+unhide	forensic
+upx	binary misc
+urh	radio
+veracrypt	crypto defensive
+volatility3	forensic
+vulscan	scanner *
+wavemon	wireless
+wifite	cracker wireless
+wireshark-cli	networking sniffer
+wireshark-qt	networking sniffer *
+wpscan	scanner webapp *
+xortool	crypto
+yara	malware
+zaproxy	fuzzer proxy webapp
+zmap	scanner
+zssh	misc networking
+zzuf	fuzzer

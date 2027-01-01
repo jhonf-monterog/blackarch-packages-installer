@@ -1,0 +1,3 @@
+# phishkin3 and sslstrip3 close if wifipumpkin3 has not opened before, which is what copies the
+# settings: until then, those of the package
+sed --in-place 's|^\( *\)if path.isfile(filename):|\1if not path.isfile(filename):\n\1    filename = "/usr/share/wifi-pumpkin/wifipumpkin3/data/config/app/" + path.basename(filename)\n&|' "$site/wifipumpkin3/core/utility/collection.py"

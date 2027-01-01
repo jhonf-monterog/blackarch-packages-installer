@@ -1,0 +1,1 @@
+launch lfimap /usr/share/lfimap python3 -m lfimap.lfimap

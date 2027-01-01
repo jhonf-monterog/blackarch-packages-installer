@@ -1,0 +1,2 @@
+pypi certipy-ad==5.1.0
+pypi --force-reinstall --no-deps certipy-ad==4.8.2

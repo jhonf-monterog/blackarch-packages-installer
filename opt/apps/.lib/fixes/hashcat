@@ -1,0 +1,4 @@
+# bisq2hashcat.py uses a file that the package lacks
+download https://raw.githubusercontent.com/hashcat/hashcat/v8.1.0/tools/protobuf/wallet_pb2.py \
+  d64ca6fc17855f8d6ddeaa6d4b96916ee8b03d76cdd53aad1fb3d4c9ba7542be "$site/protobuf/wallet_pb2.py"
+pypi --force-reinstall --no-deps protobuf==3.20.3

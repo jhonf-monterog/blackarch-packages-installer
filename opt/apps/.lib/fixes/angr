@@ -1,0 +1,2 @@
+# its libraries have to be of its same version
+pypi --force-reinstall --no-deps {pyvex,claripy,cle,archinfo}==9.2.194 pycparser==2.23

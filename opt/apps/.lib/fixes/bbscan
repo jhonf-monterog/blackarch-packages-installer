@@ -1,0 +1,2 @@
+to_python3 bbscan
+pypi httpx==0.29.0 beautifulsoup4==4.15.0 dnspython==2.9.2 pyjsparser==2.7.1

@@ -1,0 +1,3 @@
+# its package has a web page instead of the program, which the author's site no longer has. Its
+# licence, the one of Perl, allows to give it away: this is the one of the BlackArch of 2023
+install -m 755 /opt/apps/.lib/files/morxcrack /usr/bin/morxcrack

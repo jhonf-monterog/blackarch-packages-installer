@@ -1,0 +1,4 @@
+# the last version for Python 2
+archive libxml2-2.9.11-1-x86_64 a1b4ca94675945fb09844ece74573fe102d2edbb45b5f83d6938c7fa18bd259d
+archive libxml2-2.9.11-1-x86_64 a1b4ca94675945fb09844ece74573fe102d2edbb45b5f83d6938c7fa18bd259d zst 'usr/lib/python2.7/*'
+archive icu-69.1-1-x86_64 e8ed44a06d7a02a244c6b07c5ed16c5d081f49c8ff8aa2c1255acce582324220

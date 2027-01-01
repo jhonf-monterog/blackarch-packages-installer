@@ -1,0 +1,6 @@
+venv2 /usr/share/vipermonkey
+# it asks for versions that there are not, and works with others
+rm /usr/share/vipermonkey/vipermonkey.egg-info/requires.txt
+pypi2 oletools==0.60.2 pyparsing==2.2.0
+# vbashell forgets to say which file it opens: none
+sed --in-place 's/ViperMonkey()/ViperMonkey("", "")/' "$site2/vipermonkey/vbashell.py"

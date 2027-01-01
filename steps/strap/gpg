@@ -1,0 +1,20 @@
+#!/bin/bash
+#
+# gpg, for strap.sh: it fetches the signers' keys with "gpg --recv-keys" (dirmngr), which fails
+# on networks that block port 11371 or the keyserver. This one tries the normal gpg first and,
+# if it fails, downloads the key over HTTPS (curl) from keyserver.ubuntu.com and imports it.
+# Security does not change: strap.sh still requires the keyring signature to come from one of
+# its trusted fingerprints (KEYRING_SIGNERS).
+
+case " $* " in
+  *" --recv-keys "*) ;;
+  *) exec /usr/bin/gpg "$@" ;;
+esac
+/usr/bin/gpg "$@" && exit 0
+fpr="${*: -1}"
+[[ $fpr =~ ^[0-9A-Fa-f]{40}$ ]] || exit 2
+curl -fsSL --retry 2 --max-time 60 \
+    "https://keyserver.ubuntu.com/pks/lookup?op=get&options=mr&search=0x$fpr" |
+  /usr/bin/gpg --batch --import || exit 2
+/usr/bin/gpg --batch --list-keys "$fpr" >/dev/null || exit 2
+echo "$fpr" >> "$(dirname "$0")/https-keys"

@@ -1,0 +1,4 @@
+# errors of its code: the function no longer takes these, and the library has no stdout
+sed -i 's/^    androlyze_main(.*/    androlyze_main(None, args.apk)/' /usr/bin/androlyze
+sed -i 's/= io\.stdout\.write/= print/' "$site"/androguard/misc.py
+sed -i 's/coloransi.TermColors/androconf.Color/' "$site"/androguard/misc.py

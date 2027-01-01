@@ -1,0 +1,2 @@
+launch androidmeda /usr/share/androidmeda python3 androidmeda.py
+pypi -r /usr/share/androidmeda/requirements.txt

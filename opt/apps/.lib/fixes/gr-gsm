@@ -1,0 +1,9 @@
+# its package has the code of before the one for the current GNU Radio
+rm -rf "$site"/gnuradio/gsm /usr/lib/libgnuradio-gsm.so*
+download https://codeload.github.com/ptrkrysik/gr-gsm/tar.gz/a0041a6 \
+  332b961ca7a598b2bea74e34bc96a56ce07d3aa1c55925bf551f04aea7a02bd2 /tmp/gr-gsm.tar.gz
+bsdtar --extract --file /tmp/gr-gsm.tar.gz --directory /tmp
+cmake -S /tmp/gr-gsm-a0041a6 -B /tmp/gr-gsm -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr > /dev/null
+cmake --build /tmp/gr-gsm --parallel 2 > /dev/null
+cmake --install /tmp/gr-gsm > /dev/null
+rm -r /tmp/gr-gsm /tmp/gr-gsm-a0041a6 /tmp/gr-gsm.tar.gz

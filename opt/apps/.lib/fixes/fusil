@@ -1,0 +1,3 @@
+pypi2 python-ptrace==0.8.1
+pypi2 python-xlib==0.33
+sed --in-place '/^from ptrace.compatibility import any/d' /usr/bin/fusil-libc-printf   # Python has it

@@ -1,0 +1,2 @@
+# it does not work with a newer Java
+launch cafebabe / /usr/lib/jvm/java-8-openjdk/jre/bin/java -jar /usr/share/cafebabe/Cafebabe-Editor-0.1.2.jar

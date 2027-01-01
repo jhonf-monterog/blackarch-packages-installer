@@ -1,0 +1,3 @@
+to_python3 ccache2kirbi2 ccacheedit2 kerberoscomm2 kirbi2ccache2
+pypi minikerberos==0.0.7
+pypi setuptools==80.10.2

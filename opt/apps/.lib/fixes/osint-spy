@@ -1,0 +1,2 @@
+old_venv /usr/share/osint-spy 3.8 2020-06-01 -r /usr/share/osint-spy/requirements.txt
+launch osint-spy /usr/share/osint-spy venv/bin/python osint-spy.py

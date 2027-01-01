@@ -1,0 +1,1 @@
+launch osintgram /usr/share/osintgram python3 -m uvicorn src.web.app:app --host 127.0.0.1 --port 8000

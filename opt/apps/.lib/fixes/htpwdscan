@@ -1,0 +1,2 @@
+# an error of its code, when it does not know the size of the terminal
+sed -i 's/^    return int(cr\[1\]), int(cr\[0\])/    return (int(cr[1]), int(cr[0])) if cr else None/' /usr/share/htpwdscan/lib/consle_width.py

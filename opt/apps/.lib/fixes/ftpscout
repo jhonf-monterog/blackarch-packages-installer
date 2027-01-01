@@ -1,0 +1,2 @@
+# an error of its code, when there is no connection
+sed -i 's/^\t\tconnection.close()/\t\tif "connection" in locals(): connection.close()/' "$site/ftpscout.py"

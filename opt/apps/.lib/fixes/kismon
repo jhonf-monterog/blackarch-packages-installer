@@ -1,0 +1,2 @@
+# an error of its code: it takes the image before it is finished
+sed -i '/pixbuf = loader.get_pixbuf()/{N;s/\(.*\)\n\(.*\)/\2\n\1/}' "$site"/kismon/map.py

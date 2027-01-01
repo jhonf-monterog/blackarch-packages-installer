@@ -1,0 +1,4 @@
+# it asks for .NET 6: with the current one it also works
+launch avaloniailspy /usr/share/avaloniailspy DOTNET_ROLL_FORWARD=LatestMajor ./ILSpy
+# it mixes its HarfBuzz with the one of the system, and closes: only the one of the system
+ln --symbolic --force /usr/lib/libharfbuzz.so.0 /usr/share/avaloniailspy/runtimes/linux-x64/native/libHarfBuzzSharp.so

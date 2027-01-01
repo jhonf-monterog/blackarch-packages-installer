@@ -1,0 +1,3 @@
+# it asks for old versions, that do not compile any more
+sed -i -E "s/(dependency .(concurrent-ruby|concurrent-ruby-ext|http_parser.rb|msgpack|oj|ox|oj_mimic_json|typhoeus|rb-readline). *),.*/\1/" /usr/share/arachni/arachni.gemspec
+gemfile /usr/share/arachni irb

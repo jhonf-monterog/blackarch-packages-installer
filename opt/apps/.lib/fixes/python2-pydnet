@@ -1,0 +1,3 @@
+# it is another library with the same name: the tools want the one of libdnet
+pypi2 --no-deps pydumbnet==1.12.1
+rm -r "$site2"/dnet

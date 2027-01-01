@@ -1,0 +1,10 @@
+# it was built with another version of openscap, whose function to save fixes has other arguments now
+download https://github.com/OpenSCAP/scap-workbench/releases/download/1.2.1/scap-workbench-1.2.1.tar.bz2 \
+  d1508461d0e841cf8b8063877904b8b4bb0dae26c6c5370e47e0255157fdb84f /tmp/scap.tar.bz2
+bsdtar --extract --file /tmp/scap.tar.bz2 --directory /tmp
+sed --in-place 's/constData(), outputFile.handle())/constData(), "FILE", NULL, outputFile.handle(), 0)/' /tmp/scap-workbench-1.2.1/src/RemediationRoleSaver.cpp
+sed --in-place 's/-Werror//' /tmp/scap-workbench-1.2.1/CMakeLists.txt
+cmake -S /tmp/scap-workbench-1.2.1 -B /tmp/scap -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_POLICY_VERSION_MINIMUM=3.5 > /dev/null
+cmake --build /tmp/scap --parallel 2 > /dev/null 2>&1
+cmake --install /tmp/scap > /dev/null
+rm -r /tmp/scap /tmp/scap-workbench-1.2.1 /tmp/scap.tar.bz2

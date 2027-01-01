@@ -1,0 +1,2 @@
+launch tidconsole /usr/share/tidos-framework python3 tidos.py
+launch tidv2 /usr/share/tidos-framework python3 tidos.py

@@ -1,0 +1,3 @@
+# version 1 of ruby-nmap has other names
+sed -i "s/'ruby-nmap'/'ruby-nmap', '< 1'/" /usr/share/yasuo/Gemfile
+gemfile /usr/share/yasuo

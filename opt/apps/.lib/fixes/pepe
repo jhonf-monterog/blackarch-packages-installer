@@ -1,0 +1,2 @@
+# the library now asks for the key when it is created
+sed -i 's/^from pushsafer import Client, init/from pushsafer import Client/; /^ *init(privatekey=/d; s/client = Client("")/client = Client(conf["keys"]["pushsafer"])/' /usr/share/pepe/Utilsy.py

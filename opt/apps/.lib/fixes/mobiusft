@@ -1,0 +1,11 @@
+# its package has version 1.12, for Python 2, and its libraries fail: version 2.32, for Python 3
+rm -rf "$site2"/{mobius,pymobius}* /usr/{include/mobius,lib/libmobius.so,share/mobiusft,bin/mobius*}
+download https://codeload.github.com/eduardoaguiar-oss/mobiusft/tar.gz/e0a9d54 \
+  76972484cf52fa68c61b99a9e28575ce2cc532d848f42b1ce98e25de01e684e7 /tmp/mobiusft.tar.gz
+bsdtar --extract --file /tmp/mobiusft.tar.gz --directory /tmp
+CXXFLAGS="-I/usr/include/libxml2 -include unistd.h" cmake -Wno-dev -S /tmp/mobiusft-e0a9d54 -B /tmp/mobiusft \
+  -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr > /dev/null
+cmake --build /tmp/mobiusft --parallel "$(nproc)" > /dev/null
+cmake --install /tmp/mobiusft > /dev/null
+mv /usr/bin/mobius_bin.sh /usr/bin/mobius
+rm -r /tmp/mobiusft /tmp/mobiusft-e0a9d54 /tmp/mobiusft.tar.gz

@@ -1,0 +1,4 @@
+# its package does not install its libraries, one of them is no longer published, and the command
+# opens a file that is not a program: the version that its authors publish
+old_venv /usr/share/archivebox 3.13 2026-10-28 archivebox==0.9.77
+ln -sf ../share/archivebox/venv/bin/archivebox /usr/bin/archivebox

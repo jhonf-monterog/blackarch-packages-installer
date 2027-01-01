@@ -1,0 +1,4 @@
+pypi --force-reinstall --no-deps protobuf==3.20.3
+pypi safe-pysha3==1.0.7 solc-select==1.2.0
+any_version manticore
+old_python

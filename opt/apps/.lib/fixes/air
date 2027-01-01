@@ -1,0 +1,2 @@
+# its directory for the logs is a link to this one, which the package does not have
+mkdir -p /var/log/air

@@ -1,0 +1,1 @@
+launch rsactftool /usr/share/rsactftool PYTHONPATH=src python3 -m RsaCtfTool

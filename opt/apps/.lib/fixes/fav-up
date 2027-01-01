@@ -1,0 +1,2 @@
+# the current library already brings its data
+sed -i 's/UserAgent(use_external_data=.*)/UserAgent()/' /usr/bin/fav-up

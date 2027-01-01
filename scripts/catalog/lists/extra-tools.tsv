@@ -1,0 +1,107 @@
+# BlackArch tools that scripts/catalog does not find on its own, because they have no
+# command in /usr/bin or no category, or whose entry in help-flags.txt has the wrong
+# directory or options. These lines win over help-flags.txt. Columns, separated by tabs:
+#   name in the menu
+#   package
+#   what it opens: a directory (a terminal in it), a program with its options (after
+#   "bash" or "ruby" if its command in /usr/bin is broken), or "python MODULE" /
+#   "python2 MODULE" (a Python console with that library loaded)
+#   categories, only if the package has none
+
+# directories
+42zip	42zip	/usr/share/42zip
+android-ndk	android-ndk	/opt/android-ndk
+android-sdk	android-sdk	/opt/android-sdk/tools
+assetnote-wordlists	assetnote-wordlists	/usr/share/assetnote-wordlists
+azazel	azazel	/usr/share/azazel
+blisqy	blisqy	/usr/share/blisqy
+btcrack	btcrack	/usr/share/windows/btcrack
+cachedump-1.1	cachedump	/usr/share/windows/cachedump/cachedump-1.1
+country-ip-blocks	country-ip-blocks	/usr/share/country-ip-blocks
+crypthook	crypthook	/usr/share/crypthook
+didier-stevens-suite	didier-stevens-suite	/usr/share/didier-stevens-suite	forensic malware
+directorytraversalscan	directorytraversalscan	/usr/share/windows/directorytraversalscan
+dr-checker	dr-checker	/usr/share/dr-checker
+dragon-backdoor	dragon-backdoor	/usr/share/windows/dragon
+enyelkm	enyelkm	/usr/share/enyelkm-1.2
+epicwebhoneypot	epicwebhoneypot	/usr/share/epicwebhoneypot
+evilmaid	evilmaid	/usr/share/evilmaid
+ffuf-scripts	ffuf-scripts	/usr/share/ffuf-scripts
+firmware-mod-kit	firmware-mod-kit	/usr/share/firmware-mod-kit
+firstexecution	firstexecution	/usr/share/firstexecution/WindowsPENative
+fuzztalk	fuzztalk	/usr/share/windows/fuzztalk
+honssh	honssh	/usr/share/honssh
+hookanalyser	hookanalyser	/usr/share/windows/hookanalyser/Hook Analyser 3.4
+hyperion-crypter	hyperion-crypter	/usr/share/windows/hyperion-crypter
+idb	idb	/usr/share/idb
+ikeprobe	ikeprobe	/usr/share/windows/ikeprobe
+intercepter-ng	intercepter-ng	/usr/share/windows/intercepter-ng
+invoke-cradlecrafter	invoke-cradlecrafter	/usr/share/windows/invoke-cradlecrafter
+invoke-dosfuscation	invoke-dosfuscation	/usr/share/windows/invoke-dosfuscation
+invoke-obfuscation	invoke-obfuscation	/usr/share/windows/invoke-obfuscation
+jynx2	jynx2	/usr/share/jynx2
+lisa.py	lisa.py	/usr/share/lisa.py
+malwareanalyser	malwareanalyser	/usr/share/windows/malwareanalyser
+mbenum	mbenum	/usr/share/windows/mbenum
+ntds-decode	ntds-decode	/usr/share/windows/ntds-decode
+nuclei-templates	nuclei-templates	/usr/share/nuclei-templates	fingerprint recon scanner webapp
+oat	oat	/usr/share/oat
+orakelcrackert	orakelcrackert	/usr/share/orakelcrackert
+payloadsallthethings	payloadsallthethings	/usr/share/payloadsallthethings
+pextractor	pextractor	/usr/share/windows/pextractor
+php-rfi-payload-decoder	php-rfi-payload-decoder	/usr/share/php-rfi-payload-decoder
+php-vulnerability-hunter	php-vulnerability-hunter	/usr/share/windows/php-vulnerability-hunter
+pmap-windows	pmap	/usr/share/windows/pmap
+preeny	preeny	/usr/share/preeny
+pwdump7	pwdump	/usr/share/windows/pwdump
+radiography	radiography	/usr/share/windows/radiography
+redpoint	redpoint	/usr/share/nmap/scripts/redpoint
+regview	regview	/opt/windows/regview
+resourcehacker	resourcehacker	/usr/share/windows/resourcehacker
+scap-security-guide	scap-security-guide	/usr/share/scap-security-guide
+seclists	seclists	/usr/share/seclists
+shellcodecs	shellcodecs	/usr/share/shellcodecs
+sigspotter	sigspotter	/usr/share/windows/sigspotter/SigSpotter
+ssh-mitm-openssh	ssh-mitm	/usr/share/ssh-mitm
+staekka	staekka	/opt/staekka
+sulley	sulley	/usr/share/sulley
+superscan	superscan	/usr/share/windows/superscan
+syringe	syringe	/usr/share/windows/syringe
+tsh-sctp	tsh-sctp	/usr/share/tsh-sctp
+upnp-pentest-toolkit	upnp-pentest-toolkit	/usr/share/windows/upnp-pentest-toolkit
+viproy-voipkit	viproy-voipkit	/usr/share/viproy-voipkit
+wifichannelmonitor	wifichannelmonitor	/usr/share/windows/wifichannelmonitor
+winhex	winhex	/usr/share/windows/winhex
+
+# programs
+chronoleak	chronoleak	ruby /usr/lib/ruby/gems/3.4.0/gems/chronoleak-0.0.1/bin/chronoleak -h
+cloudleak	logspecter	/usr/bin/cloudleak --help
+dockerscan	dockerscan	/usr/bin/dockerscan/dockerscan -h
+doxxx-track	doxxx	/usr/bin/doxxx-track -h
+logspecter	logspecter	/usr/bin/logspecter --help
+pepper	pepper	/usr/bin/pepper
+prometheus-firewall	prometheus-firewall	/usr/bin/prometheus-firewall -h
+yeti	yeti	/usr/bin/yeti --help
+pysearch	python-search-engine-parser	/usr/bin/pysearch -h	recon
+sandmap	sandmap	bash /usr/share/sandmap/bin/sandmap
+
+# Python libraries
+adversarial-robustness-toolbox	adversarial-robustness-toolbox	python art
+cleverhans	cleverhans	python cleverhans
+formatstringexploiter	formatstringexploiter	python formatStringExploiter
+jeangrey	jeangrey	python phoenixAES
+python-frida	python-frida	python frida
+python-ivre	python-ivre	python ivre
+python-lief	python-lief	python lief
+roadlib	roadlib	python roadtools.roadlib
+tlsfuzzer	tlsfuzzer	python tlsfuzzer
+triton	triton	python triton
+mrtparse	mrtparse	python2 mrtparse
+netscan2	netscan2	python2 netscan
+pyexfil	pyexfil	python2 pyexfil
+python2-capstone	python2-capstone	python2 capstone
+python2-darts.util.lru	python2-darts.util.lru	python2 darts.lib.utils.lru
+python2-frida	python2-frida	python2 frida
+python2-hpfeeds	python2-hpfeeds	python2 hpfeeds
+python2-ivre	python2-ivre	python2 ivre
+python2-utidylib	python2-utidylib	python2 tidy

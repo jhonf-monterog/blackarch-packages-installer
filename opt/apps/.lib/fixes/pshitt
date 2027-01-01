@@ -1,0 +1,2 @@
+# it looks for its key in the current directory
+sed -i "s|default='test_rsa.key'|default='/usr/share/pshitt/test_rsa.key'|" /usr/bin/pshitt

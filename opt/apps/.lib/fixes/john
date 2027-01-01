@@ -1,0 +1,19 @@
+cd /usr/lib/john
+# Python 2 code
+sed -i '1s/python$/python2/' DPAPImk2john.py aix2john.py ibmiscanner2john.py keyring2john.py pcap2john.py ps_token2john.py
+sed -i '1s/.*/#!\/usr\/bin\/perl -l/' leet.pl
+launch network2john / tshark -X lua_script:/usr/lib/john/network2john.lua
+download https://raw.githubusercontent.com/openwall/john/1.9.0-Jumbo-1/run/jtrconf.pm eadb8ae2b3a31bac68257c134a69e79a75c4a3177616303e6b1199667793fabf /usr/share/perl5/vendor_perl/jtrconf.pm
+pypi parsimonious==0.11.0 pysap==0.2.1
+pypi --force-reinstall --no-deps protobuf==3.20.3
+cpan Compress::Raw::Lzma Data::Plist
+# bitcoin2john, the version for Python 3. bsddb3 is called berkeleydb now, and the wallets are from
+# before version 6 of Berkeley DB
+download https://raw.githubusercontent.com/openwall/john/e693018704/run/bitcoin2john.py \
+  7621674df0371952ba3939f3b563b12ee8a8566da0d53be0dfb825e4ecb6d385 bitcoin2john.py
+sed -i 's/import bsddb3\.db/import berkeleydb.db/' bitcoin2john.py
+mkdir --parents /tmp/db/lib
+ln -s /usr/include/db5.3 /tmp/db/include
+ln -s /usr/lib/libdb-5.3.so /tmp/db/lib/libdb.so
+BERKELEYDB_DIR=/tmp/db pypi berkeleydb==18.1.23
+rm -r /tmp/db

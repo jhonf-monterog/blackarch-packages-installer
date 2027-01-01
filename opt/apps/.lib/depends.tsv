@@ -1,0 +1,345 @@
+# What some packages need and do not declare: without it, their tools do not open. env
+# installs it with them. The package, a tab and what it needs, separated by spaces
+abcd	python2-pillow6 libxml2-legacy
+ad-ldap-enum	python-msldap
+aiengine	pcre
+aircrack-ng	python-requests
+airpwn	openssl-1.0
+amoco	python-rich
+angrop	python-pwntools
+anonify	firefox
+argus-clients	rrdtool
+arp-scan	perl-text-csv
+arpstraw	libnotify python2-py libxml2-legacy
+astra	python-requests python-pymongo python-celery python-dateutil python-tzlocal python-pyjwt
+autorecon	python-toml python-unidecode python-psutil python-platformdirs python-colorama impacket python-requests
+autosint	libxml2-legacy
+aws-extender-cli	python-packaging
+backdoorme	python-six
+badsecrets	python-yara python-colorama
+basedomainname	ruby-getoptlong
+bbot	python-yara
+bluediving	libxml2-legacy perl-switch
+boofuzz	python-packaging
+brakeman	ruby-erb ruby-racc
+bruteforce-wallet	db
+brutemap	python2-backports
+btscanner	libxml2-legacy
+bulk-extractor	openssl-1.1
+bunny	openssl-1.1
+c5scan	libxml2-legacy
+cafebabe	jre8-openjdk
+caido-desktop	fuse2 nss gtk3 alsa-lib
+canari	tk
+certsync	python-ldap3 impacket
+changeme	python-standard-telnetlib
+checkov	python-packaging
+chiasm-shell	python-setuptools
+cintruder	python2-pillow6
+ciphr	ruby-base64
+cloudget	python-pip
+comission	python-setuptools
+cookie-cadger	jre8-openjdk
+cppcheck	qt6-tools
+credmaster	python-packaging
+cryptohazemultiforcer	ncurses5-compat-libs
+ctf-party	ruby-bundler
+ctunnel	openssl-1.0
+cubicsdr	sdl2-compat
+cve-search	python-packaging
+darkjumper	perl-libwww
+deathstar	python-setuptools
+deblaze	python2-pillow6
+detectem	python-setuptools
+dfir-ntfs	python-llfuse
+dislocker	mbedtls3
+dnscan	python-packaging
+dnsdiag	python-httpx2
+dnsmap	python-dnspython
+dnswatch	python-colorama
+domain-stats	python-diskcache python-flask
+doozer	python2-passlib
+drupwn	python-setuptools
+dvcs-ripper	perl-dbi
+elettra-gui	sdl2-compat
+enumerid	python-dnspython
+eos	python-setuptools
+erl-matter	python2 python-pyasyncore nettle3
+evil-winrm	ruby-erb
+evillimiter	python-setuptools
+expose	gtk2 libxss gconf nss
+fakenet-ng	python-netifaces python-dpkt python-dnslib python-pyftpdlib python-jinja libnetfilter_queue
+faradaysec	python-sh python-gevent python-bleach python-pyjwt python-pyotp
+fingerprinter	ruby-erb
+firebaseenum	python-beautifulsoup4
+flare-floss	python-google-re2 python-msgspec python-shtab
+forager	python-packaging
+freeradius	perl-dbi perl-net-ip
+freewifi	python-packaging
+fs-nyarl	lib32-glibc
+fssb	openssl-1.0
+ftp-fuzz	python2
+fuddly	python-rich python-textual
+fuzzowski	python-standard-telnetlib
+genisys	python-requests python-standard-imghdr
+geoedge	python2
+gethsploit	python2-requests
+getsploit	python-click python-rich python-meteorjson python-ijson
+glpwnme	python-pynacl
+gocabrito	ruby-csv
+goofuzz	jq
+gr-gsm	cmake make gcc pkgconf pybind11 python-packaging python-setuptools
+grabber	python2 python2-beautifulsoup3
+grammarinator	python-flatbuffers python-xxhash python-regex python-enlighten
+graphinder	python-setuptools
+graphql-cop	python-termcolor
+habu	python-dnspython python-netifaces python-cryptography python-netifaces2 python-ipwhois python-python-whois python-regex python-tldextract python-setuptools
+haiti	ruby-irb
+harpoon	python-pytz python-dateutil python-requests python-ipy python-passivetotal python-pythreatgrid2 python-simplejson python-pyasn python-pypdns python-dnspython python-pyhunter python-httpx python-virustotal-api python-pypermacc python-archiveis python-censys python-pycrtsh python-otxv2 python-phonenumbers python-telethon python-standard-imghdr python-pymisp python-pysafebrowsing python-shodan python-pybinaryedge python-geoip2 python-pygithub python-spyonweb
+hash-buster	python-websocket-client
+hashcat	python-asn1crypto python-pycryptodome python-plyvel python-cryptography python-pyasn1 perl-dbi perl-dbd-sqlite
+hasher	python2-setuptools
+hashpump	openssl-1.0
+hbad	openssl-1.0
+hellraiser	ruby-erb
+hiddeneye	python-setuptools
+hiddeneye-legacy	python-setuptools
+honeycreds	python-requests
+hopper	libxml2-legacy
+htcap	python-standard-pipes
+htrosbif	perl-uri
+httpgrep	python-httpx
+hungry-interceptor	python2-monotonic
+ibrute	libxml2-legacy
+icmpsh	perl-netpacket perl-net-rawip
+iisbruteforcer	openssl-1.0
+impacket-ba	python-pcapy python-pyasyncore
+indxparse	python2-jinja python2-fuse python2-wxpython3 python-jinja python-wxpython python-fusepy
+inetsim	perl-json perl-string-crc32
+intelmq	python-setuptools
+intersect	python2
+iotaudit	python-mcp
+iptv	python2-protobuf
+ipv4bypass	python-python-nmap
+ipv6toolkit	perl-net-ip perl-net-dns
+isr-form	perl-html-parser
+javasnoop	jdk8-openjdk
+jefferson	python-dissect.cstruct
+john	python-asn1crypto python2 python-protobuf python-pyasn1 python2-pyasn1 python-ldap3 perl-ldap python-scapy perl-digest-md4 ruby ruby-getoptlong wireshark-cli python2-pycryptodome python2-dpkt python2-scapy python2-dnspython db5.3
+jok3r	python-setuptools
+jondo	jre8-openjdk
+junkie	inetutils openssl-1.0
+kamerka	python-setuptools python-folium python-geopy python-twitter python-elasticsearch
+katana-framework	jre-openjdk
+keimpx	python-standard-telnetlib
+khc	openssl-1.0
+kitty-framework	python2-setuptools python2-certifi
+klee	libxml2-legacy
+knock	python-httpx python-pyopenssl python-dotenv python-rich
+ld-shatner	lib32-glibc
+leo	qgis
+letmefuckit-scanner	python2-requests
+liffy	python-rich python-yaml
+littleblackbox	openssl-1.0
+lte-cell-scanner	bladerf itpp
+luyten	jre8-openjdk
+malboxes	python-appdirs python-boto3
+malcom	python2-netifaces python2-dateutil python2-pymongo python2-dnspython
+malicious-pdf	python-validators
+maligno	python2-six
+malscan	python2-yara
+maltrieve	python2-setuptools python2-magic
+mana	python2-scapy openssl-1.0 net-tools dhcp python2-twistedx python2-pyopenssl
+manticore	python-typing_extensions python-pydantic
+maryam	python-requests
+massbleed	python2
+mat	python2-gobject
+matroschka	python2-pillow6
+mitmf	python2-pillow6
+mobiusft	cmake make gcc pkgconf python-cairo python-gobject gtk3 gtksourceview4 smbclient
+mobsf	jdk-openjdk
+moloch	pcre
+mptcp-abuse	python2-netaddr python2-pycryptodome
+mqtt-pwn	python-six
+msvpwn	openssl-1.0
+multimac	lib32-glibc
+multiscanner	python2-reportlab
+mybff	libxml2-legacy
+nacker	python-netifaces python-netaddr python-scapy
+netactview	libxml2-legacy
+nikto	perl-xml-writer
+nsearch	python-python-nmap
+nsec3walker	python2
+ntdsxtract	python2-pycryptodome
+ntlmv1-multi	python-pycryptodome
+nxcrypt	python2
+obevilion	unzip
+oclhashcat	ocl-icd
+one-lin3r	python-setuptools
+openscap	python-docker openssh
+openwebrx	python-setuptools
+owtf	python-blinker python-tornado python-sqlalchemy python-sqlalchemy-mixins python-six python-pyjwt python-bcrypt python-pyotp python-beautifulsoup4 python-psycopg2
+pack	enchant nuspell hunspell libvoikko hspell
+packerid	python-capstone
+packet-o-matic	libxml2-legacy
+pacumen	python2-regex
+pass-station	ruby-csv ruby-irb
+passe-partout	openssl-1.0
+pastejacker	python-setuptools
+pbscan	openssl-1.1
+pcapxray	python-pydantic
+pcredz	python-pcapy
+peach-fuzz	python2-pysocks python2-psutil python2-pyserial python2-pyelftools python2-intervaltree python2-dateutil
+peepdf	python-six
+pemcracker	openssl-1.0
+pipal	ruby-getoptlong
+polyswarm	python-packaging
+prads	perl-xml-writer perl-switch pcre
+proxenet	python-legacy-cgi lua53
+proxmark3	python-pyserial python-pyscard lua54 python-bitstring
+proxybroker2	python-yaml
+ps1encode	ruby-base64
+pth-toolkit	libxcrypt-compat
+pwncat-caleb	python-setuptools python-crypt_r
+pwndbg	lldb
+pyersinia	python-six
+pymeta	python-tldextract
+pyrdp	pyside6 python-progressbar python-scapy python-av
+python-google-streetview	python-setuptools
+python-mmbot	python-setuptools
+python-peid	python-msgspec
+python-search-engine-parser	python-fake-useragent
+python-ssh-mitm	tk python-argcomplete python-textual python-wrapt python-protobuf python-pyte python-lxml python-aiohttp
+python-witnessme	uvicorn python-pydantic python-fastapi python-python-multipart python-setuptools python-jinja
+python2-api-dnsdumpster	python-api-dnsdumpster
+python2-capstone	python2-setuptools
+python2-cymruwhois	python2-setuptools
+python2-frida-tools	python2-setuptools python2-backports.functools_lru_cache
+python2-google-streetview	python2-setuptools python2-certifi
+python2-jsbeautifier	python2-setuptools
+python2-oletools	python2-setuptools
+python2-pcodedmp	python2-setuptools
+python2-peepdf	python2-setuptools
+python2-pydnet	libdnet
+python2-shodan	python2-setuptools python2-ipaddress python2-certifi
+python2-utidylib	python2 python2-six
+qrljacker	python-pytz
+quark-engine	python-plotly
+quickscope	python-yara
+rabid	ruby-irb
+raccoon	python-setuptools
+ratproxy	openssl-1.0
+rawr	libxml2-legacy python2-pillow6
+rbkb	ruby-eventmachine
+rdesktop-brute	openssl-1.0
+rdwatool	python-xlsxwriter python-requests
+recoverjpeg	imagemagick gcc make pkgconf
+responder	python-standard-pipes python-setuptools
+revipd	python2-requests
+revsh	openssl-1.0
+rfcat	python-pyserial
+rfidiot	python-pycryptodome tk python-pyasn1
+roadrecon	python-openpyxl
+roadtx	roadlib python-cbor2 python-packaging python-setuptools python-lxml
+rombuster	python-badges python-prompt_toolkit
+routerhunter	python2-requests
+rrs	openssl-1.0
+rsmangler	ruby-getoptlong
+rustbuster	openssl-1.1
+saleae-logic	nss
+samdump2	openssl-1.0
+sandsifter	python2-capstone
+savvycan	qt5-declarative
+scap-workbench	cmake make gcc
+scoutsuite	python-packaging
+sdn-toolkit	python2-requests python2-scapy python2-iptools
+seeker	python-packaging
+sentrypeer	opendht-c llhttp
+sharpfuzz	dotnet-runtime-10.0
+shellcode-compiler	lib32-glibc lib32-gcc-libs
+shootback	python2-future
+shreder	python-badges python-prompt_toolkit pex
+sickle	python-capstone python-keystone
+simtrace2	gcc make pkgconf autoconf automake libtool
+siparmyknife	perl-html-parser
+sippts	python-requests
+sipvicious	python-scapy
+skipfish	pcre
+skiptracer	libxml2-legacy
+sloth-fuzzer	openssl-1.0
+smalisca	python2-graphviz
+smbbf	openssl-1.0
+snallygaster	python-lxml
+snapception	python2-setuptools
+snare	python-more-itertools python-protobuf
+sniffles	python-setuptools
+snmpcheck	ruby-getoptlong
+snoopy-ng	python2-twistedx python2-pyopenssl
+socialfish	python-flask-socketio
+socialpwned	python-standard-imghdr
+sparrow-wifi	usbutils
+speedpwn	openssl-1.0
+spf	python-pyopenssl python-service-identity
+sprayhound	python-setuptools
+sprayingtoolkit	python-packaging mitmproxy python-docopt python-termcolor python-lxml python-requests-ntlm
+sqlpat	openssl-1.0
+ssh-privkey-crack	openssl-1.0
+sslnuke	openssl-1.0
+stacs	python-colorama python-zstandard
+stegcracker	python-setuptools
+stig-viewer	java-openjfx
+stoq	python-setuptools
+stringsifter	python-pytest
+subscraper	python-taser
+tachyon-scanner	python-async-timeout
+tactical-exploitation	python-selenium
+tcpjunk	openssl-1.0 libxml2-legacy
+tekdefense-automater	python2-requests
+tftp-fuzz	python2
+thc-pptp-bruter	openssl-1.0
+theharvester	python-deprecated
+threatspec	python-setuptools
+tilt	python2-beautifulsoup4
+tlsenum	python2-typing
+tomcatwardeployer	python-mechanize
+torcrawl	python-networkx python-pyvis
+truegaze	python-setuptools
+twint	python-async-timeout
+ubertooth	python-numpy
+ufonet	python-legacy-cgi
+ultimate-facebook-scraper	python-yaml python-webdriver-manager python-packaging
+uncaptcha2	python-standard-aifc
+uniofuzz	python2
+unisec	ruby-bundler
+usb-canary	python2-typing
+username-anarchy	ruby-getoptlong
+userrecon-py	python-setuptools
+v3n0m	python-async-timeout
+vhostscan	python-setuptools
+vipermonkey	python2-typing python2-prettytable python2-unidecode python2-olefile python2-regex python2-colorlog python2-xlrd
+volatility-extra	python2 python2-distorm python2-pycryptodome python2-lxml python2-yara python2-simplejson libxml2-legacy python2-pysocks
+vpnpivot	openssl-1.1
+vulture-black	python-click
+w3af	libxml2-legacy
+wapiti	python-playwright python-yaml
+web2ldap	python-legacy-cgi python-crypt_r python-standard-imghdr
+webacoo	perl-uri
+webkiller	python-six
+webspa	jre8-openjdk
+wfuzz	python-setuptools python-legacy-cgi webkit2gtk-4.1 python-wxpython
+wifi-pumpkin	python-setuptools
+wifiphisher	python-six
+wmbusmeters	libxml2-legacy
+wol-e	python2-impacket
+wolpertinger	openssl-1.0
+wordpresscan	libxml2-legacy
+ws-attacker	jre8-openjdk
+wxhexeditor	sdl2-compat
+xfltreat	lksctp-tools
+xsrfprobe	python-pydantic python-rapidfuzz
+xsscrapy	python2-beautifulsoup3
+xsssniper	libxml2-legacy
+xxeinjector	ruby-base64
+yaf	pcre
+yeti	python-yaml python-artifacts python-fastapi python-beautifulsoup4 python-validators python-bcrypt python-tzlocal
+zeek	python-gitpython python-semantic-version zeromq python-websocket-client

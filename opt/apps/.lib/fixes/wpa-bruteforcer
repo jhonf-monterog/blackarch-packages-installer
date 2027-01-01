@@ -1,0 +1,3 @@
+# it looks for its files in the folder where it is
+install -D /usr/bin/wpa-bruteforcer /usr/share/wpa-bruteforcer/wpa-bruteforcer.py
+launch wpa-bruteforcer /usr/share/wpa-bruteforcer python2 wpa-bruteforcer.py

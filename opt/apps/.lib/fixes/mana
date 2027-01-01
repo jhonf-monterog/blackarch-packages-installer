@@ -1,0 +1,1 @@
+sed -i -E 's/^python /python2 /' /usr/share/mana-toolkit/run-mana/*.sh

@@ -1,0 +1,2 @@
+# it does not work with a newer Java
+sed -i 's|exec java|exec /usr/lib/jvm/java-8-openjdk/jre/bin/java|' /usr/bin/luyten

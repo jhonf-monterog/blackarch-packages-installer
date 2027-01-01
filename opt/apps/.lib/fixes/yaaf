@@ -1,0 +1,2 @@
+# it was built for Python 3.12
+cp -R /usr/lib/python3.12/site-packages/. "$site"/

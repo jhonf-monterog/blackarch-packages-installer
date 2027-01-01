@@ -1,0 +1,3 @@
+old_venv /usr/share/autopwn 3.8 2019-12-31 Flask-restplus flask-sqlalchemy flask-apscheduler click_shell requests pysqlite3 setuptools
+cp --recursive "$site"/autopwn* /usr/share/autopwn/venv/lib/python3.8/site-packages/
+sed --in-place '1s|.*|#!/usr/share/autopwn/venv/bin/python|' /usr/bin/autopwn /usr/bin/autopwn-cli

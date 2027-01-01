@@ -1,0 +1,1 @@
+pypi2 --force-reinstall --no-deps tld==0.10

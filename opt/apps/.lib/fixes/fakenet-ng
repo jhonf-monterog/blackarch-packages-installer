@@ -1,0 +1,7 @@
+# it is a program of Python 3, and its package installs it for Python 2, without its command,
+# usr/bin/fakenet
+mv "$site2"/fakenet "$site"/
+launch fakenet / python3 -m fakenet.fakenet
+# it uses what pyOpenSSL has removed since then
+pypi --force-reinstall netfilterqueue==1.1.0 pyopenssl==24.2.1 cryptography==43.0.3
+sed --in-place 's/service dns-clean restart/resolvectl flush-caches/' "$site"/fakenet/configs/*.ini

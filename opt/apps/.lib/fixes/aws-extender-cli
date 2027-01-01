@@ -1,0 +1,4 @@
+# its versions of these libraries do not work with the current Python
+cd /usr/share/aws-extender-cli/venv
+bin/python -m pip install --upgrade boto3==1.45.9 botocore==1.45.9 six==1.17.0 zombie-imp==0.0.4
+cp lib/python3*/site-packages/six.py lib/python3*/site-packages/boto/vendored/six.py

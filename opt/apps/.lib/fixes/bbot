@@ -1,0 +1,2 @@
+launch bbot /usr/share/bbot python3 -m bbot.cli
+pypi /usr/share/bbot

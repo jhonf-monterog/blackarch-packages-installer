@@ -1,0 +1,3 @@
+(cd /usr/bin && to_python3 rfidiot-*)
+# its library is for Python 3, in the folder of Python 2
+cp -R "$site2"/rfidiot "$site"/

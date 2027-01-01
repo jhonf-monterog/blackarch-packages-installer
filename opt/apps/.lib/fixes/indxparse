@@ -1,0 +1,5 @@
+(cd /usr/bin && to_python3 ./*INDX*.py MFTView.py SDS_get_index.py extract_mft_record_slack.py fuse-mft.py get_file_info.py list_mft.py tree_mft.py)
+# its library is for Python 3, in the folder of Python 2
+cp "$site2"/{BinaryParser,FileMap,MFT,Progress,SDS,SortedCollection,get_file_info}.py "$site"/
+pypi fusepy==3.0.1
+sed -i '1i #!/usr/bin/env python3' /usr/bin/INDXParse.py

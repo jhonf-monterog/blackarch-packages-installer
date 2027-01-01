@@ -1,0 +1,2 @@
+to_python3 frida-ios-dump
+pypi paramiko==5.1.0 scp==0.16.2 tqdm==4.70.2

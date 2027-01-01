@@ -1,0 +1,2 @@
+launch chiron-local-link /usr/share/chiron python2 chiron_local_link.py
+launch chiron-nd /usr/share/chiron python2 chiron_local_link.py

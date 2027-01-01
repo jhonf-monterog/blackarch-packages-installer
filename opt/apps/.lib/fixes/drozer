@@ -1,0 +1,3 @@
+launch drozer-complete /usr/share/drozer python2 drozer-complete
+launch drozer-repository /usr/share/drozer python2 drozer-repository
+pypi2 --force-reinstall --no-deps protobuf==3.17.3

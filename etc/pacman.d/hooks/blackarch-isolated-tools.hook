@@ -1,0 +1,15 @@
+# written by blackarch-packages-installer. The isolated tools of the BlackArch menu
+# (/opt/apps) are not installed in the system: this stops pacman before it changes
+# anything. Exit code 3 of guard is the only one that does.
+[Trigger]
+Operation = Install
+Operation = Upgrade
+Type = Package
+Target = *
+
+[Action]
+Description = Checking that isolated BlackArch tools stay out of the system...
+When = PreTransaction
+Exec = /bin/sh -c 'python3 -I /opt/apps/.lib/env guard; [ $? -ne 3 ]'
+NeedsTargets
+AbortOnFail

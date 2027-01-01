@@ -1,0 +1,13 @@
+# its package has the scripts of the build instead of the programs
+download https://codeload.github.com/osmocom/simtrace2/tar.gz/e6e7739 \
+  f9f069b8b1a9af92e55e53c7e5d6928b82d524c7acdeba71a23a939d122b7cf7 /tmp/simtrace2.tar.gz
+bsdtar --extract --file /tmp/simtrace2.tar.gz --directory /tmp
+cd /tmp/simtrace2-e6e7739/host
+echo 1079 > ../.tarball-version
+sed --in-place "s|^Version: UNKNOWN|Version: 1.9.0|" /usr/lib/pkgconfig/libosmo*.pc   # the package does not say which one it is
+autoreconf --force --install &> /dev/null
+./configure --quiet --prefix=/usr --disable-static --disable-werror > /dev/null
+make --silent > /dev/null 2>&1
+make --silent install > /dev/null
+cd /
+rm -r /tmp/simtrace2-e6e7739 /tmp/simtrace2.tar.gz

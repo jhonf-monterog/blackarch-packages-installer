@@ -1,0 +1,1 @@
+launch silenttrinity-teamserver /usr/share/silenttrinity python3 st.py teamserver

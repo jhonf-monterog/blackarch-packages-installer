@@ -1,0 +1,3 @@
+# Flask changed the name of its extensions
+grep -rlZ 'flask\.ext\.' /usr/share/hungry-interceptor | xargs -0 sed -i 's/from flask\.ext\./from flask_/'
+pypi2 --force-reinstall --no-deps flask_pymongo==0.5.2

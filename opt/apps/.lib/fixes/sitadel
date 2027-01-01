@@ -1,0 +1,2 @@
+launch sitadel /usr/share/sitadel python3 -m sitadel
+pypi selectolax==1.0.2

@@ -1,0 +1,3 @@
+gemfile /usr/share/ssrf-proxy celluloid
+# the current version of its library has another name for this
+grep -rl 'celluloid/current' /usr/share/ssrf-proxy/{lib,bin} | xargs -r sed -i 's/celluloid\/current/celluloid/'

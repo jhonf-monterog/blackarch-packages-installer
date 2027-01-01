@@ -1,0 +1,2 @@
+# it was built with the version 6, and uses what has not changed
+ln -s libreadline.so.8 /usr/lib/libreadline.so.6

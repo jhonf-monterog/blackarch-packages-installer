@@ -1,0 +1,10 @@
+# sort-pictures uses exif, which is not in the repositories
+download https://github.com/libexif/exif/releases/download/exif-0_6_22-release/exif-0.6.22.tar.gz \
+  41d07977f1619c6ea2e0edc1f2fc5598610f026b1a26afc814f03d9c79dd0b84 /tmp/exif.tar.gz
+bsdtar --extract --file /tmp/exif.tar.gz --directory /tmp
+cd /tmp/exif-0.6.22
+./configure --quiet --prefix=/usr --disable-nls > /dev/null
+make --silent > /dev/null
+make --silent install > /dev/null
+cd /
+rm -r /tmp/exif-0.6.22 /tmp/exif.tar.gz

@@ -1,0 +1,5 @@
+# its copies of these two do not work with the current Python
+pypi six==1.17.0 urllib3==1.26.20
+cd /usr/share/cloudmare/thirdparty
+rm -r six* urllib3
+ln -s "$site"/six.py "$site"/urllib3 .

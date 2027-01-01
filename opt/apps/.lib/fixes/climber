@@ -1,0 +1,2 @@
+# the library no longer has it, and it only frees memory
+sed -i '/ResourceManager/d' /usr/share/climber/Exscript/protocols/SSH2.py

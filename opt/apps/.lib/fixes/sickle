@@ -1,0 +1,5 @@
+# its package does not have its code
+download https://codeload.github.com/wetw0rk/Sickle/tar.gz/adb2193 \
+  e717f4f5cdb54635a8b85eab7089eb476f2866faccbe366287d8a610fc759c8e /tmp/sickle.tar.gz
+bsdtar --extract --file /tmp/sickle.tar.gz --directory "$site" --strip-components 2 '*/src/sickle'
+rm /tmp/sickle.tar.gz

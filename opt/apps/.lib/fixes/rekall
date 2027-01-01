@@ -1,0 +1,8 @@
+# its package installs its libraries for the Python of the system, and they are for an old one. One
+# of them has a mistake that uv does not accept, and the pip of then does
+old_venv /usr/share/rekall 3.8 2020-12-31 pip setuptools wheel pypykatz ipython 'rdflib[sparql]==4.2.2' 'psutil<6' PyYAML
+mkdir /tmp/pyblake2   # it does not build with the GCC of now, and Python already has what it does
+echo 'from setuptools import setup; setup(name="pyblake2", version="0.9.3", py_modules=["pyblake2"])' > /tmp/pyblake2/setup.py
+echo 'from hashlib import blake2b, blake2s' > /tmp/pyblake2/pyblake2.py
+(cd /usr/share/rekall && venv/bin/pip install --quiet --disable-pip-version-check --use-deprecated legacy-resolver /tmp/pyblake2 --requirement requirements.txt)
+rm -r /tmp/pyblake2

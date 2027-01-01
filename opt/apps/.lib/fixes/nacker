@@ -1,0 +1,2 @@
+to_python3 nacker
+sed -i -E 's/^(\s*)print ([^(].*)$/\1print(\2)/; s/^import Queue/import queue/; s/\bQueue\./queue./g' /usr/share/nacker/caravan/*.py

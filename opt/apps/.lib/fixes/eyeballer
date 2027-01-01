@@ -1,0 +1,2 @@
+old_venv /usr/share/eyeballer 3.10 2023-04-30 tensorflow-cpu augmentor click matplotlib numpy pandas pillow scikit-learn jinja2 progressbar2
+launch eyeballer /usr/share/eyeballer venv/bin/python eyeballer.py

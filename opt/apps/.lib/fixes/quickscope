@@ -1,0 +1,5 @@
+# it asks for a version of yara that does not compile any more: it uses the one of Arch
+venv /usr/share/quickscope
+cd /usr/share/quickscope
+sed -i -E '/^yara-python/d; s/^(prompt_toolkit)==.*/\1/' requirements.txt
+venv/bin/python -m pip install -r requirements.txt

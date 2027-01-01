@@ -1,0 +1,2 @@
+pypi --force-reinstall --no-deps urllib3==1.26.20
+pypi --force-reinstall --no-deps sectools==1.4.4

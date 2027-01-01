@@ -1,0 +1,4 @@
+pypi2 tqdm==4.64.1 flask_cors==5.0.0 celery==4.4.7 elasticsearch-curator==5.8.4 elasticsearch==6.8.2 sqlalchemy-datatables==2.0.1 rarfile==4.0
+any_version multiscanner
+pypi2 --force-reinstall --no-deps rarfile==2.8 flask-cors==3.0.10
+pypi2 stix2==2.1.0

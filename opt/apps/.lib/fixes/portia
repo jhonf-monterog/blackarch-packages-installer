@@ -1,0 +1,3 @@
+# its copy of impacket is for Python 3, and it has another one
+rm -r /usr/share/portia/impacket
+ln -s modules/impacket/impacket /usr/share/portia/impacket

@@ -1,0 +1,3 @@
+# "sudo TOOL" finds the BlackArch tools that live in an isolated environment too: Arch's
+# secure_path plus their shortcuts, at the end so that they never hide a system program
+Defaults secure_path="/usr/local/sbin:/usr/local/bin:/usr/bin:/opt/apps/.bin"

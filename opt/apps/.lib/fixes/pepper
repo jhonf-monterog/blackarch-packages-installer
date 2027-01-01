@@ -1,0 +1,3 @@
+# the library changed the name
+sed -i 's/logging\.LOGGING_LEVEL/logging.LEVEL/' /usr/share/pepper/modules/*.py
+pypi lief==1.0.0

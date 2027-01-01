@@ -1,0 +1,3 @@
+# it asks git for its version, and it is not a clone; and this is of Python 2
+sed -i 's/^PATCH_ID = .*/PATCH_ID = ""/' /usr/share/zeus-scanner/lib/core/settings.py
+sed -i 's/^\(\s*\)\(reload(sys)\|sys.setdefaultencoding(.*)\)$/\1pass/' /usr/share/zeus-scanner/zeus.py
