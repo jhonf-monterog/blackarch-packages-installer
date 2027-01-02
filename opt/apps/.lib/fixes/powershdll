@@ -1,0 +1,2 @@
+# three of its directories lack the permission to enter them: only root could
+chmod --recursive a+rX /usr/share/windows/powershdll
