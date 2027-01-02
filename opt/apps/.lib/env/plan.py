@@ -16,7 +16,9 @@ class Plan:
         self.closure = repos.closure([pkg])
         self.isolated = self.is_lang(pkg) or pkg in FIXED
         if self.isolated:
-            self.env = sorted(p for p in self.closure if p == pkg or self.is_lang(p))
+            # a package with a fix goes in too: its fix only runs inside an environment, and
+            # pacman does not install it in the system (hcxtools, which hashcatch needs)
+            self.env = sorted(p for p in self.closure if p == pkg or p in FIXED or self.is_lang(p))
         else:
             self.env = []
         self.system = sorted(self.closure - set(self.env))
