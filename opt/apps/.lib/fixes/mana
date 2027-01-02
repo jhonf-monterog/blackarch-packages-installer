@@ -1,1 +1,3 @@
 sed -i -E 's/^python /python2 /' /usr/share/mana-toolkit/run-mana/*.sh
+# this one keeps what it captures in a directory that the package does not create
+sed -i '1a mkdir --parents /var/lib/mana-toolkit/sslsplit' /usr/share/mana-toolkit/run-mana/start-nat-full.sh

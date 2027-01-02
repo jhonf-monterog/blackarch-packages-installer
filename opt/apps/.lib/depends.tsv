@@ -2,12 +2,14 @@
 # installs it with them. The package, a tab and what it needs, separated by spaces
 abcd	python2-pillow6 libxml2-legacy
 ad-ldap-enum	python-msldap
+afl++	libatomic
 aiengine	pcre
 aircrack-ng	python-requests
 airpwn	openssl-1.0
 amoco	python-rich
 angrop	python-pwntools
 anonify	firefox
+argus	net-snmp
 argus-clients	rrdtool
 arp-scan	perl-text-csv
 arpstraw	libnotify python2-py libxml2-legacy
@@ -24,6 +26,7 @@ boofuzz	python-packaging
 brakeman	ruby-erb ruby-racc
 bruteforce-wallet	db
 brutemap	python2-backports
+btproxy-mitm	python2-gobject
 btscanner	libxml2-legacy
 bulk-extractor	openssl-1.1
 bunny	openssl-1.1
@@ -164,6 +167,7 @@ mqtt-pwn	python-six
 msvpwn	openssl-1.0
 multimac	lib32-glibc
 multiscanner	python2-reportlab
+mvt	python-platformdirs
 mybff	libxml2-legacy
 nacker	python-netifaces python-netaddr python-scapy
 netactview	libxml2-legacy
@@ -182,7 +186,7 @@ owtf	python-blinker python-tornado python-sqlalchemy python-sqlalchemy-mixins py
 pack	enchant nuspell hunspell libvoikko hspell
 packerid	python-capstone
 packet-o-matic	libxml2-legacy
-pacumen	python2-regex
+pacumen	python2-regex libquadmath
 pass-station	ruby-csv ruby-irb
 passe-partout	openssl-1.0
 pastejacker	python-setuptools
@@ -317,7 +321,7 @@ userrecon-py	python-setuptools
 v3n0m	python-async-timeout
 vhostscan	python-setuptools
 vipermonkey	python2-typing python2-prettytable python2-unidecode python2-olefile python2-regex python2-colorlog python2-xlrd
-volatility-extra	python2 python2-distorm python2-pycryptodome python2-lxml python2-yara python2-simplejson libxml2-legacy python2-pysocks
+volatility-extra	python2 python2-distorm python2-pycryptodome python2-lxml python2-yara python2-simplejson libxml2-legacy python2-pysocks python2-requests
 vpnpivot	openssl-1.1
 vulture-black	python-click
 w3af	libxml2-legacy

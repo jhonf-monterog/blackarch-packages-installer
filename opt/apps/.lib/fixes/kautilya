@@ -1,0 +1,2 @@
+# its package does not install the libraries of its Gemfile
+gemfile /usr/share/kautilya
