@@ -54,7 +54,10 @@ gemfile() (
   rm -f Gemfile.lock
   bundle config set --local path vendor/bundle
   bundle config set --local without 'development test docs spec prof'
+  # with the libraries of the system, and not the copies that these two unpack on their own: they
+  # would give their files to the user that made them, as unpack explains
   bundle config set --local build.nokogiri --use-system-libraries
+  bundle config set --local build.sqlite3 --enable-system-libraries
   bundle install --quiet
 )
 
