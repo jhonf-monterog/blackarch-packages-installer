@@ -1,0 +1,2 @@
+# one start in ten it chooses another logo, and joins it as bytes with text: Python 3 does not
+sed --in-place "s/\]) + contact/]).decode('utf-8') + contact/" /usr/share/scanqli/logo.py
