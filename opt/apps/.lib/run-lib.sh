@@ -84,6 +84,17 @@ root_only() {
 # others do run, but stop at once without root: they write into their own directory
 needs_root() { root_only || grep -qxF "$TOOL" "$LIB/root.txt"; }
 
+# the file of a program of PATH. "command -v" also finds the functions of this script, and a
+# tool can have the name of one (prepare)
+program_file() (
+  IFS=:
+  set -f
+  for d in $PATH; do
+    if [ -f "${d:-.}/$1" ] && [ -x "${d:-.}/$1" ]; then echo "${d:-.}/$1"; exit 0; fi
+  done
+  exit 1
+)
+
 on_system() {
   if [ -n "$DIRECTORY" ]; then
     [ -d "$DIRECTORY" ]
@@ -94,7 +105,7 @@ on_system() {
     return
   fi
   ! root_only || return 0
-  p="$(command -v "$TOOL" 2>/dev/null)" || return 1
+  p="$(program_file "$TOOL")" || return 1
   # a shortcut in /opt/apps/.bin to an isolated environment does not count
   ! grep -qs '^# shortcut from /opt/apps' "$p"
 }
@@ -170,7 +181,7 @@ fi
 [ "$mode" != isolated ] || set -- $ENVIRONMENT run "$PACKAGE" -- "$@"
 ! needs_root || set -- sudo "$@"
 if [ $menu -eq 1 ]; then
-  "$@"
+  (exec "$@")   # exec: the program, and not a function of this script with its name
   finish $?
 fi
 exec "$@"
