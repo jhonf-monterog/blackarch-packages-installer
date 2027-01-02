@@ -1,0 +1,10 @@
+# Installs everything with the test of blackarch-bootstrap each time that this installer changes.
+name: test
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  test:
+    uses: jhonf-monterog/blackarch-bootstrap/.github/workflows/test.yml@main
