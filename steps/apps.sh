@@ -77,7 +77,7 @@ connect_apps() {
 environments() { sudo python3 -I "$APPS/.lib/env" "$@"; }
 
 update_environments() {
-  local outdated pkg
+  local outdated pkg code
   msg "Isolated environments"
   if ! outdated="$(environments outdated)"; then
     fail "Search for updates of the isolated tools: the mirrors could not be reached"
@@ -85,10 +85,13 @@ update_environments() {
   fi
   result "Search for updates of the isolated tools"
   for pkg in $outdated; do
-    if environments prepare "$pkg"; then
-      result "Update of $pkg"
-    else
-      fail "Update of $pkg: its isolated environment could not be rebuilt (the old one stays)"
-    fi
+    code=0
+    environments prepare "$pkg" || code=$?
+    case $code in
+      0) result "Update of $pkg" ;;
+      # exit code 3 of prepare: it needs no environment any more
+      3) result "Removal of the isolated environment of $pkg: pacman installs it now, the next time it is opened" ;;
+      *) fail "Update of $pkg: its isolated environment could not be rebuilt (the old one stays)" ;;
+    esac
   done
 }

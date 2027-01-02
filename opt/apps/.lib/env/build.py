@@ -13,10 +13,12 @@ from layer import run_scripts
 from place import recover, replace
 from plan import Plan
 from repos import Repos, pacman_conf, sync
-from shims import make_shims
+from shims import make_shims, remove_shims
 from state import env_dir, installed_versions, is_current, missing_libs, read_meta, short_version
 
 NOT_FILES = (".PKGINFO", ".BUILDINFO", ".MTREE", ".INSTALL", ".CHANGELOG")
+# exit code of prepare when pacman installs the package, without an environment
+NOT_ISOLATED = 3
 
 
 class NotBuilt(Exception):
@@ -42,7 +44,7 @@ def plan_of(pkg):
         raise NotBuilt(f"{pkg} is not in pacman's repositories", 2)
     plan = Plan(repos, pkg)
     if not plan.isolated:
-        raise NotBuilt(f"{pkg} is not isolated: install it with pacman", 3)
+        raise NotBuilt(f"{pkg} is not isolated: install it with pacman", NOT_ISOLATED)
     return plan
 
 
@@ -157,14 +159,26 @@ def build(pkg, tmp):
     print(f"Environment for {pkg} ready: {len(plan.env)} packages in {final}")
 
 
+def remove(pkg):
+    """Deletes the environment of PKG and its shortcuts."""
+    remove_shims(pkg)
+    if os.path.exists(env_dir(pkg)):
+        shutil.rmtree(env_dir(pkg))
+
+
 def prepare(pkg):
-    """Creates or rebuilds the environment of PKG. If something fails, the old one stays."""
+    """Creates or rebuilds the environment of PKG. If something fails, the old one stays. If PKG
+    is not isolated any more (it had a fix, and it does not need it now), the old one goes:
+    pacman installs the package the next time that the tool is opened."""
     tmp = env_dir(pkg) + f".new-{os.getpid()}"
     try:
         recover(pkg)
         build(pkg, tmp)
     except NotBuilt as failure:
-        if str(failure):
+        if failure.code == NOT_ISOLATED and os.path.isdir(env_dir(pkg)):
+            remove(pkg)
+            print(f"{pkg} is installed with pacman now: its isolated environment was removed")
+        elif str(failure):
             print(failure, file=sys.stderr)
         return failure.code
     finally:

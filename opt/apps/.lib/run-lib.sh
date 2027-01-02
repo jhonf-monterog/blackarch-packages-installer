@@ -145,6 +145,11 @@ elif [ -d "$ENVS/$PACKAGE" ]; then
     11) msg "Rebuilding $TOOL for the current system"
         prepare || mode="" ;;
   esac
+  # pacman installs its package now, and prepare has removed the environment
+  if [ ! -d "$ENVS/$PACKAGE" ]; then
+    mode=""
+    if install_tool && on_system; then mode=system; fi
+  fi
 elif on_system; then
   mode=system
   $ENVIRONMENT check "$PACKAGE"

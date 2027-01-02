@@ -40,7 +40,8 @@ ones of other tools or with the ones the system uses. Instead:
 Commands (the ones that change something need root):
   type PACKAGE        "isolated", "system" or "unknown"
   needs PACKAGE       what it needs and does not declare, to install it with it (depends.tsv)
-  prepare PACKAGE     create or rebuild the environment (root)
+  prepare PACKAGE     create or rebuild the environment (root). Exit 3 if pacman installs the
+                      package now: then it removes the environment that it had
   check PACKAGE       exit 0 to open the tool as it is, 10 if there is a new version of its
                       environment, 11 if the environment is not valid any more or if something
                       that the tool needs is not installed
@@ -53,19 +54,15 @@ Commands (the ones that change something need root):
                       pacman's arguments, before pacman asks for confirmation
 """
 import os
-import shutil
 import sys
 
-from build import prepare
-from catalog import tools_of
-from config import SHIMS
+import build
 from fixes import UNDECLARED
 from guard import ask, guard
 from mount import run
 from plan import Plan
 from repos import Repos
-from shims import is_shim
-from state import env_dir, read_meta
+from state import read_meta
 from updates import check, outdated
 
 
@@ -85,12 +82,7 @@ def needs(pkg):
 
 def remove(pkg):
     meta = read_meta(pkg) or {}
-    for tool, _ in tools_of(pkg):
-        shim = os.path.join(SHIMS, tool)
-        if is_shim(shim):
-            os.remove(shim)
-    if os.path.exists(env_dir(pkg)):
-        shutil.rmtree(env_dir(pkg))
+    build.remove(pkg)
     print(f"Environment for {pkg} removed.")
     if meta.get("system"):
         print("Packages installed system-wide for it (in case you want to remove them): " + meta["system"])
@@ -98,7 +90,7 @@ def remove(pkg):
 
 
 NEED_ROOT = ("prepare", "remove", "outdated")
-OF_A_PACKAGE = {"type": kind, "needs": needs, "prepare": prepare, "check": check, "remove": remove}
+OF_A_PACKAGE = {"type": kind, "needs": needs, "prepare": build.prepare, "check": check, "remove": remove}
 
 
 def main(argv):

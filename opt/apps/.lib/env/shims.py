@@ -15,6 +15,13 @@ def is_shim(path):
         return False
 
 
+def remove_shims(pkg):
+    for tool, _ in tools_of(pkg):
+        shim = os.path.join(SHIMS, tool)
+        if is_shim(shim):
+            os.remove(shim)
+
+
 def make_shims(pkg):
     """Shortcuts in .bin to use the package's tools from any terminal (not when
     the tool is also installed on the system: that one is found first)."""
