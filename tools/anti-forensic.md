@@ -1,6 +1,6 @@
 # anti-forensic
 
-✅ 14 installed · ❌ 0 removed · [All the types](../README.md#tools-by-type)
+✅ 13 installed · ❌ 1 removed · [All the types](../README.md#tools-by-type)
 
 |Name|Version|Description|State|
 |---|---|---|---|
@@ -11,7 +11,7 @@
 |[smem-secure-delete](http://www.thc.org/)|1:1.b63d814-1|Secure file, disk, swap, memory erasure utilities. (a tool of secure-delete)|✅ Installed|
 |[srm](http://www.thc.org/)|1:1.b63d814-1|Secure file, disk, swap, memory erasure utilities. (a tool of secure-delete)|✅ Installed|
 |[sswap](http://www.thc.org/)|1:1.b63d814-1|Secure file, disk, swap, memory erasure utilities. (a tool of secure-delete)|✅ Installed|
-|[the\_cleaner.sh](http://www.thc.org/)|1:1.b63d814-1|Secure file, disk, swap, memory erasure utilities. (a tool of secure-delete)|✅ Installed|
+|[the\_cleaner.sh](http://www.thc.org/)|1:1.b63d814-1|Secure file, disk, swap, memory erasure utilities. (a tool of secure-delete)|❌ Removed: wipes the temporary files and the history of the user as soon as it opens, without asking. Use srm|
 |[unredact](https://github.com/legitbizXYZ/unredact.tools)|0.2.2-1|Inspect and scrub file metadata, broken PDF redactions and tracking dots. (a tool of unredact-tools)|✅ Installed|
 |[unredact-file](https://github.com/legitbizXYZ/unredact.tools)|0.2.2-1|Inspect and scrub file metadata, broken PDF redactions and tracking dots. (a tool of unredact-tools)|✅ Installed|
 |[unredact.tools](https://github.com/legitbizXYZ/unredact.tools)|0.2.2-1|Inspect and scrub file metadata, broken PDF redactions and tracking dots. (a tool of unredact-tools)|✅ Installed|

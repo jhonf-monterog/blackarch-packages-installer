@@ -1,6 +1,6 @@
 # recon
 
-✅ 782 installed · ❌ 9 removed · [All the types](../README.md#tools-by-type)
+✅ 781 installed · ❌ 10 removed · [All the types](../README.md#tools-by-type)
 
 |Name|Version|Description|State|
 |---|---|---|---|
@@ -466,7 +466,7 @@
 |[nsec3walker-dicthashes](https://dnscurve.org/nsec3walker.html)|20101223-6|Enumerate domain names using DNSSEC. (a tool of nsec3walker)|✅ Installed|
 |[nsec3walker-query](https://dnscurve.org/nsec3walker.html)|20101223-6|Enumerate domain names using DNSSEC. (a tool of nsec3walker)|✅ Installed|
 |[nsec3walker-randomhashes](https://dnscurve.org/nsec3walker.html)|20101223-6|Enumerate domain names using DNSSEC. (a tool of nsec3walker)|✅ Installed|
-|[nsec3walker-unhash](https://dnscurve.org/nsec3walker.html)|20101223-6|Enumerate domain names using DNSSEC. (a tool of nsec3walker)|✅ Installed|
+|[nsec3walker-unhash](https://dnscurve.org/nsec3walker.html)|20101223-6|Enumerate domain names using DNSSEC. (a tool of nsec3walker)|❌ Removed: reads what nsec3walker-collect writes, which does not work. Use n3map|
 |[nslookup](https://www.isc.org/software/bind/)|9.20.32-1|A complete, highly portable implementation of the DNS protocol (a tool of bind)|✅ Installed|
 |[nsupdate](https://www.isc.org/software/bind/)|9.20.32-1|A complete, highly portable implementation of the DNS protocol (a tool of bind)|✅ Installed|
 |[ntlmrecon](https://github.com/sachinkamath/ntlmrecon)|81.64d7f9d-2|A tool to enumerate information from NTLM authentication enabled web endpoints.|✅ Installed|

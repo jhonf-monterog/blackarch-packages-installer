@@ -1,6 +1,6 @@
 # misc
 
-✅ 522 installed · ❌ 4 removed · [All the types](../README.md#tools-by-type)
+✅ 521 installed · ❌ 5 removed · [All the types](../README.md#tools-by-type)
 
 |Name|Version|Description|State|
 |---|---|---|---|
@@ -452,7 +452,7 @@
 |[rogue-mysql-server](https://github.com/Gifts/Rogue-MySql-Server)|2.78ebbfc-3|A rogue MySQL server written in Python.|✅ Installed|
 |[rr](https://github.com/mozilla/rr)|6869.556551e4-1|A Record and Replay Framework.|✅ Installed|
 |[rr-collect-symbols.py](https://github.com/mozilla/rr)|6869.556551e4-1|A Record and Replay Framework. (a tool of rr)|✅ Installed|
-|[rr\_exec\_stub](https://github.com/mozilla/rr)|6869.556551e4-1|A Record and Replay Framework. (a tool of rr)|✅ Installed|
+|[rr\_exec\_stub](https://github.com/mozilla/rr)|6869.556551e4-1|A Record and Replay Framework. (a tool of rr)|❌ Removed: a part of rr, not a program to open. Use rr|
 |[rstrings-rbkb](https://github.com/emonti/rbkb)|v0.7.3.r3.g4645025-1|A miscellaneous collection of command-line tools related to pen-testing and reversing. (a tool of rbkb)|✅ Installed|
 |[rtfm](https://github.com/leostat/rtfm)|95.a807a80-6|A database of common, interesting or useful commands, in one handy referable form.|✅ Installed|
 |[rules\_optimize](https://github.com/hashcat/hashcat-utils)|1.10-1|Set of small utilities that are useful in advanced password cracking (a tool of hashcat-utils)|✅ Installed|

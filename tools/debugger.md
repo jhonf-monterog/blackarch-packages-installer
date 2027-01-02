@@ -1,6 +1,6 @@
 # debugger
 
-✅ 93 installed · ❌ 0 removed · [All the types](../README.md#tools-by-type)
+✅ 92 installed · ❌ 1 removed · [All the types](../README.md#tools-by-type)
 
 |Name|Version|Description|State|
 |---|---|---|---|
@@ -74,7 +74,7 @@
 |[rizin](https://rizin.re)|0.9.1-1|Open-source tools to disasm, debug, analyze and manipulate binary files|✅ Installed|
 |[rr](https://github.com/mozilla/rr)|6869.556551e4-1|A Record and Replay Framework.|✅ Installed|
 |[rr-collect-symbols.py](https://github.com/mozilla/rr)|6869.556551e4-1|A Record and Replay Framework. (a tool of rr)|✅ Installed|
-|[rr\_exec\_stub](https://github.com/mozilla/rr)|6869.556551e4-1|A Record and Replay Framework. (a tool of rr)|✅ Installed|
+|[rr\_exec\_stub](https://github.com/mozilla/rr)|6869.556551e4-1|A Record and Replay Framework. (a tool of rr)|❌ Removed: a part of rr, not a program to open. Use rr|
 |[rz-ar](https://rizin.re)|0.9.1-1|Open-source tools to disasm, debug, analyze and manipulate binary files (a tool of rizin)|✅ Installed|
 |[rz-asm](https://rizin.re)|0.9.1-1|Open-source tools to disasm, debug, analyze and manipulate binary files (a tool of rizin)|✅ Installed|
 |[rz-ax](https://rizin.re)|0.9.1-1|Open-source tools to disasm, debug, analyze and manipulate binary files (a tool of rizin)|✅ Installed|

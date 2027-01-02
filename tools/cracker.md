@@ -1,6 +1,6 @@
 # cracker
 
-✅ 573 installed · ❌ 3 removed · [All the types](../README.md#tools-by-type)
+✅ 572 installed · ❌ 4 removed · [All the types](../README.md#tools-by-type)
 
 |Name|Version|Description|State|
 |---|---|---|---|
@@ -135,7 +135,7 @@
 |[dogechain2hashcat.py](https://github.com/hashcat/hashcat)|1:8.1.0-2|Multithreaded advanced password recovery utility (a tool of hashcat)|✅ Installed|
 |[domi-owned](https://github.com/coldfusion39/domi-owned)|41.583d0a5-12|A tool used for compromising IBM/Lotus Domino servers.|✅ Installed|
 |[doozer](https://github.com/CoalfireLabs/crackHOR)|9.5cfc8f8-5|A Password cracking utility.|✅ Installed|
-|[doozer-monitor](https://github.com/CoalfireLabs/crackHOR)|9.5cfc8f8-5|A Password cracking utility. (a tool of doozer)|✅ Installed|
+|[doozer-monitor](https://github.com/CoalfireLabs/crackHOR)|9.5cfc8f8-5|A Password cracking utility. (a tool of doozer)|❌ Removed: fails until its folders are written in the settings of doozer, which only root can change|
 |[doozestop](https://github.com/CoalfireLabs/crackHOR)|9.5cfc8f8-5|A Password cracking utility. (a tool of doozer)|✅ Installed|
 |[DPAPImk2john](https://github.com/openwall/john)|1.9.0.jumbo1-14|John the Ripper password cracker (a tool of john)|✅ Installed|
 |[dpeparser](http://www.toolswatch.org/dpe/)|1:beta002-3|Default password enumeration project|✅ Installed|

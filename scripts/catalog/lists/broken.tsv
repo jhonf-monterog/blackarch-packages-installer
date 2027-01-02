@@ -1,6 +1,6 @@
-# Tools that do not open, and that are not in the menu for that reason. To try one again,
-# delete its line, run scripts/catalog and open it with tests/tools.sh, in
-# blackarch-bootstrap. Columns, separated by tabs:
+# Tools that do not open, or that do harm as soon as they open, and that are not in the menu
+# for that reason. To try one again, delete its line, run scripts/catalog and open it with
+# tests/tools.sh, in blackarch-bootstrap. Columns, separated by tabs:
 #   tool
 #   package
 #   why it does not open
@@ -18,29 +18,37 @@ crosslinked-pwd-gen	crosslinked	the project removed it	crosslinked
 crosslinked-user-gen	crosslinked	the project removed it	crosslinked
 cudahashcat	cudahashcat	an old program for NVIDIA cards	hashcat
 dbusmap	dbusmap	needs libprocps.so.8, and it crashes with it	busctl, which is part of systemd
+doozer-monitor	doozer	fails until its folders are written in the settings of doozer, which only root can change
 doxxx-mcp	doxxx	a server for AI assistants, not a program to open	doxxx
 gerix-wifi-cracker	gerix-wifi-cracker	crashes	airgeddon
 grgsm_trx	gr-gsm	the project removed it
 grrcov	grr	needs libgflags.so.2
 grrplay	grr	needs libgflags.so.2
 grrshot	grr	needs libgflags.so.2
+hash-extender-test	hash-extender	an internal test, and it crashes
 haystack-show	haystack	calls a function that its code does not have
 ilty	ilty	needs pcapObject, which no longer exists	wireshark
 ipba2	ipba2	the package lacks its window	mvt-ios
+llk	logkeys	looks for its script in /usr/etc, and the package has it in /etc	logkeys
+llkk	logkeys	looks for its script in /usr/etc, and the package has it in /etc	logkeys
 modes_rx	gr-air-modes	uses a part that GNU Radio removed	dump1090
 monkey-island	infection-monkey	the package lacks its web page, and the project has hardly changed since 2025
 msf-json-rpc.ru	metasploit	a configuration file, not a program	msfrpcd
 msf-ws.ru	metasploit	a configuration file, not a program	msfdb
 multitun	multitun	lacks mtcrypt	chisel
 nsec3walker-collect	nsec3walker	needs bsddb	n3map
+nsec3walker-unhash	nsec3walker	reads what nsec3walker-collect writes, which does not work	n3map
 pacumen_timeseries.py	pacumen	lacks automatamm
 pappy	pappy-proxy	lacks pappyproxy.pap	mitmproxy
 pdfwalker	pdfwalker	needs gtk2 for Ruby, which does not work with the current one	pdfsh
 pupygen	pupy	fails with the current M2Crypto	sliver-server
 qtmsfconsole	sploitego	lacks canari.easygui	msfconsole
+ropeme-exploit	ropeme	an example that only works with the program that it attacks, and it has no help
+rr_exec_stub	rr	a part of rr, not a program to open	rr
 sha-test	john	an internal test, with a Perl module that no longer exists
 shelling	shelling	an extension of Burp Suite, not a program	commix
 stews-discovery	stews	needs a zgrab2 with changes that nobody packages
+the_cleaner.sh	secure-delete	wipes the temporary files and the history of the user as soon as it opens, without asking	srm
 tiger	tiger	the package lacks almost all of it	lynis
 tinfoleak2	tinfoleak2	needs PyQt4 for Python 2
 tls-attacker-Attacks	tls-attacker	the project removed it	testssl

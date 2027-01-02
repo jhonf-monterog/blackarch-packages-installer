@@ -1,6 +1,7 @@
 # BlackArch tools that scripts/catalog does not find on its own, because they have no
 # command in /usr/bin or no category, or whose entry in help-flags.txt has the wrong
-# directory or options. These lines win over help-flags.txt. Columns, separated by tabs:
+# directory or options, or has none and needs them. These lines win over help-flags.txt.
+# Columns, separated by tabs:
 #   name in the menu
 #   package
 #   what it opens: a directory (a terminal in it), a program with its options (after
@@ -70,20 +71,32 @@ syringe	syringe	/usr/share/windows/syringe
 tsh-sctp	tsh-sctp	/usr/share/tsh-sctp
 upnp-pentest-toolkit	upnp-pentest-toolkit	/usr/share/windows/upnp-pentest-toolkit
 viproy-voipkit	viproy-voipkit	/usr/share/viproy-voipkit
+weirdaal	weirdaal	/usr/share/weirdaal
 wifichannelmonitor	wifichannelmonitor	/usr/share/windows/wifichannelmonitor
 winhex	winhex	/usr/share/windows/winhex
 
 # programs
+bletchley-analyze	bletchley	/usr/bin/bletchley-analyze -h
+checkiban	checkiban	/usr/bin/checkiban
 chronoleak	chronoleak	ruby /usr/lib/ruby/gems/3.4.0/gems/chronoleak-0.0.1/bin/chronoleak -h
 cloudleak	logspecter	/usr/bin/cloudleak --help
+densityscout	densityscout	/usr/bin/densityscout
 dockerscan	dockerscan	/usr/bin/dockerscan/dockerscan -h
 doxxx-track	doxxx	/usr/bin/doxxx-track -h
+dsfileinformation	ntdsxtract	/usr/bin/dsfileinformation
+etrace32	eresi	/usr/bin/etrace32 -h
+etrace64	eresi	/usr/bin/etrace64 -h
+filibuster	filibuster	/usr/bin/filibuster
+intelmq.bots.outputs.smtp_batch.output	intelmq	/usr/bin/intelmq.bots.outputs.smtp_batch.output -h
+kraken	kraken	/usr/bin/kraken
 logspecter	logspecter	/usr/bin/logspecter --help
 pepper	pepper	/usr/bin/pepper
 prometheus-firewall	prometheus-firewall	/usr/bin/prometheus-firewall -h
-yeti	yeti	/usr/bin/yeti --help
-pysearch	python-search-engine-parser	/usr/bin/pysearch -h	recon
 sandmap	sandmap	bash /usr/share/sandmap/bin/sandmap
+sh00t	sh00t	/usr/bin/sh00t --help
+yeti	yeti	/usr/bin/yeti --help
+brute_key	proxmark3	/usr/bin/brute_key -h	radio recon scanner
+pysearch	python-search-engine-parser	/usr/bin/pysearch -h	recon
 
 # Python libraries
 adversarial-robustness-toolbox	adversarial-robustness-toolbox	python art

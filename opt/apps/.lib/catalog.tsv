@@ -443,7 +443,7 @@ blackhole6	blackhole6	ipv6toolkit	blackarch	blackhole6		networking recon scanner
 blacknurse	blacknurse	blacknurse	blackarch	blacknurse		dos
 bleah	bleah	bleah	blackarch	bleah -h		bluetooth scanner wireless
 bless	bless	bless	blackarch	bless		misc
-bletchley-analyze	bletchley-analyze	bletchley	blackarch	bletchley-analyze		crypto
+bletchley-analyze	bletchley-analyze	bletchley	blackarch	bletchley-analyze -h		crypto
 bletchley-clonecertchain	bletchley-clonecertchain	bletchley	blackarch	bletchley-clonecertchain		crypto
 bletchley-decode	bletchley-decode	bletchley	blackarch	bletchley-decode		crypto
 bletchley-encode	bletchley-encode	bletchley	blackarch	bletchley-encode		crypto
@@ -514,7 +514,7 @@ bros	bros	brosec	blackarch	bros --help		exploitation
 browselist	browselist	browselist	blackarch		/usr/share/windows/browselist	recon windows
 brute-force	brute-force	brute-force	blackarch	brute-force -h		cracker social webapp
 brute12	brute12	brute12	blackarch		/usr/share/windows/brute12	cracker crypto windows
-brute_key	brute_key	proxmark3	extra	brute_key		radio recon scanner
+brute_key	brute_key	proxmark3	extra	brute_key -h		radio recon scanner
 bruteforce-erldp	bruteforce-erldp	erl-matter	blackarch	bruteforce-erldp		cracker exploitation
 bruteforce-luks	bruteforce-luks	bruteforce-luks	blackarch	bruteforce-luks -h		cracker crypto
 bruteforce-salted-openssl	bruteforce-salted-openssl	bruteforce-salted-openssl	blackarch	bruteforce-salted-openssl -h		cracker crypto
@@ -649,7 +649,7 @@ chapcrack	chapcrack	chapcrack	blackarch	chapcrack -h		cracker
 chapcrack-nthash	chapcrack-nthash	chapcrack	blackarch	chapcrack-nthash		cracker
 cheat-sh	cheat-sh	cheat-sh	blackarch	cheat-sh		automation misc
 check-weak-dh-ssh	check-weak-dh-ssh	check-weak-dh-ssh	blackarch	check-weak-dh-ssh -h		crypto scanner
-checkiban	checkiban	checkiban	blackarch	checkiban -h		misc
+checkiban	checkiban	checkiban	blackarch	checkiban		misc
 CheckLDAPStatus.py	CheckLDAPStatus.py	impacket-ba	blackarch	CheckLDAPStatus.py		exploitation networking
 checkov	checkov	checkov	blackarch	checkov --help		code-audit
 checkrad	checkrad	freeradius	extra	checkrad -h		wireless
@@ -933,7 +933,7 @@ delv	delv	bind	extra	delv		networking recon
 dema	dema	xplico	blackarch	dema		forensic networking
 demiguise	demiguise	demiguise	blackarch	demiguise -h		backdoor crypto windows
 denial6	denial6	thc-ipv6	extra	denial6		dos networking recon scanner spoof
-densityscout	densityscout	densityscout	blackarch	densityscout -h		misc
+densityscout	densityscout	densityscout	blackarch	densityscout		misc
 depant	depant	depant	blackarch	depant		cracker
 depdep	depdep	depdep	blackarch	depdep -h		malware networking
 dependency-check	dependency-check	dependency-check	blackarch	dependency-check		code-audit defensive scanner
@@ -1077,7 +1077,6 @@ donut	donut	donut	blackarch	donut -h		backdoor exploitation
 doona	doona	doona	blackarch	doona -h		exploitation fuzzer
 doork	doork	doork	blackarch	doork -h		recon webapp
 doozer	doozer	doozer	blackarch	doozer		cracker
-doozer-monitor	doozer-monitor	doozer	blackarch	doozer-monitor		cracker
 doozestop	doozestop	doozer	blackarch	doozestop		cracker
 dorkbot	dorkbot	dorkbot	blackarch	dorkbot -h		scanner
 dorkme	dorkme	dorkme	blackarch	dorkme -h		scanner
@@ -1121,7 +1120,7 @@ dscomputers	dscomputers	ntdsxtract	blackarch	dscomputers -h		forensic
 dsd	dsd	dsd	blackarch	dsd -h		misc
 dsd-fme	dsd-fme	dsd-fme	blackarch	dsd-fme -h		misc
 dsdeletedobjects	dsdeletedobjects	ntdsxtract	blackarch	dsdeletedobjects -h		forensic
-dsfileinformation	dsfileinformation	ntdsxtract	blackarch	dsfileinformation -h		forensic
+dsfileinformation	dsfileinformation	ntdsxtract	blackarch	dsfileinformation		forensic
 dsfs	dsfs	dsfs	blackarch	dsfs -h		scanner webapp
 dsgroups	dsgroups	ntdsxtract	blackarch	dsgroups -h		forensic
 dshell	dshell	dshell	blackarch	dshell		forensic networking
@@ -1228,8 +1227,8 @@ etherchange	etherchange	etherchange	blackarch		/usr/share/windows/etherchange	mi
 ethereum2hashcat.py	ethereum2hashcat.py	hashcat	extra	ethereum2hashcat.py		cracker
 ethereum2john	ethereum2john	john	extra	ethereum2john		cracker
 etherflood	etherflood	etherflood	blackarch		/usr/share/windows/etherflood	dos networking windows
-etrace32	etrace32	eresi	blackarch	etrace32		binary debugger disassembler reversing
-etrace64	etrace64	eresi	blackarch	etrace64		binary debugger disassembler reversing
+etrace32	etrace32	eresi	blackarch	etrace32 -h		binary debugger disassembler reversing
+etrace64	etrace64	eresi	blackarch	etrace64 -h		binary debugger disassembler reversing
 ettercap	ettercap	ettercap	extra	ettercap -h		networking sniffer
 etterfilter	etterfilter	ettercap	extra	etterfilter -h		networking sniffer
 etterlog	etterlog	ettercap	extra	etterlog -h		networking sniffer
@@ -1373,7 +1372,7 @@ fileintel	fileintel	fileintel	blackarch	fileintel -h		malware recon
 filesnarf	filesnarf	dsniff	extra	filesnarf -h		networking sniffer
 filetime.py	filetime.py	impacket-ba	blackarch	filetime.py		exploitation networking
 filezilla2john	filezilla2john	john	extra	filezilla2john		cracker
-filibuster	filibuster	filibuster	blackarch	filibuster -h		networking
+filibuster	filibuster	filibuster	blackarch	filibuster		networking
 fimap	fimap	fimap	blackarch	fimap -h		exploitation fuzzer webapp
 finalrecon	finalrecon	finalrecon	blackarch	finalrecon -h		recon
 find-dns	find-dns	find-dns	blackarch	find-dns -h		scanner
@@ -1844,7 +1843,6 @@ harpoon	harpoon	harpoon	blackarch	harpoon -h		automation recon
 hasere	hasere	hasere	blackarch	hasere -h		recon scanner
 hash-buster	hash-buster	hash-buster	blackarch	hash-buster		crypto
 hash-extender	hash-extender	hash-extender	blackarch	hash-extender -h		crypto
-hash-extender-test	hash-extender-test	hash-extender	blackarch	hash-extender-test		crypto
 hash-identifier	hash-identifier	hash-identifier	blackarch	hash-identifier		crypto
 hashcat	hashcat	hashcat	extra	hashcat		cracker
 hashcat-haiti	hashcat-haiti	haiti	blackarch	hashcat-haiti		crypto
@@ -2155,7 +2153,7 @@ intelmq.bots.outputs.restapi.output	intelmq.bots.outputs.restapi.output	intelmq	
 intelmq.bots.outputs.rpz_file.output	intelmq.bots.outputs.rpz_file.output	intelmq	blackarch	intelmq.bots.outputs.rpz_file.output		misc
 intelmq.bots.outputs.rt.output	intelmq.bots.outputs.rt.output	intelmq	blackarch	intelmq.bots.outputs.rt.output		misc
 intelmq.bots.outputs.smtp.output	intelmq.bots.outputs.smtp.output	intelmq	blackarch	intelmq.bots.outputs.smtp.output		misc
-intelmq.bots.outputs.smtp_batch.output	intelmq.bots.outputs.smtp_batch.output	intelmq	blackarch	intelmq.bots.outputs.smtp_batch.output		misc
+intelmq.bots.outputs.smtp_batch.output	intelmq.bots.outputs.smtp_batch.output	intelmq	blackarch	intelmq.bots.outputs.smtp_batch.output -h		misc
 intelmq.bots.outputs.sql.output	intelmq.bots.outputs.sql.output	intelmq	blackarch	intelmq.bots.outputs.sql.output		misc
 intelmq.bots.outputs.stomp.output	intelmq.bots.outputs.stomp.output	intelmq	blackarch	intelmq.bots.outputs.stomp.output		misc
 intelmq.bots.outputs.tcp.output	intelmq.bots.outputs.tcp.output	intelmq	blackarch	intelmq.bots.outputs.tcp.output		misc
@@ -2519,7 +2517,7 @@ knxmap	knxmap	knxmap	blackarch	knxmap -h		scanner
 koadic	koadic	koadic	blackarch	koadic		automation exploitation
 kolkata	kolkata	kolkata	blackarch	kolkata		fingerprint webapp
 konan	konan	konan	blackarch	konan -h		scanner webapp
-kraken	kraken	kraken	blackarch	kraken -h		crypto hardware mobile
+kraken	kraken	kraken	blackarch	kraken		crypto hardware mobile
 krb2john	krb2john	john	extra	krb2john		cracker
 krb5db2hashcat.py	krb5db2hashcat.py	hashcat	extra	krb5db2hashcat.py		cracker
 krbjack	krbjack	krbjack	blackarch	krbjack -h		exploitation networking
@@ -2662,8 +2660,6 @@ lldb-instr	lldb-instr	lldb	extra	lldb-instr		binary debugger reversing
 lldb-mcp	lldb-mcp	lldb	extra	lldb-mcp		binary debugger reversing
 lldb-server	lldb-server	lldb	extra	lldb-server		binary debugger reversing
 lldb-tblgen	lldb-tblgen	lldb	extra	lldb-tblgen		binary debugger reversing
-llk	llk	logkeys	blackarch	llk		keylogger
-llkk	llkk	logkeys	blackarch	llkk		keylogger
 llogin	llogin	latd	blackarch	llogin -h		misc networking
 local-php-security-checker	local-php-security-checker	local-php-security-checker	blackarch	local-php-security-checker -h		code-audit
 local_discovery6.sh	local_discovery6.sh	thc-ipv6	extra	local_discovery6.sh		dos networking recon scanner spoof
@@ -3122,7 +3118,6 @@ nsec3hash	nsec3hash	bind	extra	nsec3hash		networking recon
 nsec3walker-dicthashes	nsec3walker-dicthashes	nsec3walker	blackarch	nsec3walker-dicthashes		recon
 nsec3walker-query	nsec3walker-query	nsec3walker	blackarch	nsec3walker-query		recon
 nsec3walker-randomhashes	nsec3walker-randomhashes	nsec3walker	blackarch	nsec3walker-randomhashes		recon
-nsec3walker-unhash	nsec3walker-unhash	nsec3walker	blackarch	nsec3walker-unhash		recon
 nsend	nsend	ncpfs	blackarch	nsend		networking
 nslookup	nslookup	bind	extra	nslookup		networking recon
 nsntrace	nsntrace	nsntrace	blackarch	nsntrace -h		sniffer
@@ -4065,7 +4060,6 @@ rombuster	rombuster	rombuster	blackarch	rombuster -h		exploitation
 rookie	rookie	rookie	blackarch	rookie -h		webapp
 rootbrute	rootbrute	rootbrute	blackarch	rootbrute -h		cracker
 ropeadope	ropeadope	ropeadope	blackarch	ropeadope		anti-forensic
-ropeme-exploit	ropeme-exploit	ropeme	blackarch	ropeme-exploit		exploitation
 ropeme-readelf	ropeme-readelf	ropeme	blackarch	ropeme-readelf		exploitation
 ropeme-ropshell	ropeme-ropshell	ropeme	blackarch	ropeme-ropshell		exploitation
 ropeme-search-gadgets	ropeme-search-gadgets	ropeme	blackarch	ropeme-search-gadgets		exploitation
@@ -4087,7 +4081,6 @@ rpivot-client	rpivot-client	rpivot	blackarch	rpivot-client -h		proxy
 rpivot-server	rpivot-server	rpivot	blackarch	rpivot-server -h		proxy
 rr	rr	rr	blackarch	rr -h		debugger misc
 rr-collect-symbols.py	rr-collect-symbols.py	rr	blackarch	rr-collect-symbols.py		debugger misc
-rr_exec_stub	rr_exec_stub	rr	blackarch	rr_exec_stub		debugger misc
 rrs	rrs	rrs	blackarch	rrs -h		backdoor
 rs6	rs6	ipv6toolkit	blackarch	rs6		networking recon scanner
 rsactftool	rsactftool	rsactftool	blackarch	rsactftool -h		cracker crypto
@@ -4342,7 +4335,7 @@ sfo	sfo	sfuzz	blackarch	sfo		fuzzer
 sfscandiff	sfscandiff	skipfish	blackarch	sfscandiff -h		fuzzer scanner webapp
 sfuzz	sfuzz	sfuzz	blackarch	sfuzz -h		fuzzer
 sgn	sgn	sgn	blackarch	sgn		binary
-sh00t	sh00t	sh00t	blackarch	sh00t		misc
+sh00t	sh00t	sh00t	blackarch	sh00t --help		misc
 sha-dump	sha-dump	john	extra	sha-dump		cracker
 sha1dcsum	sha1dcsum	sha1collisiondetection	blackarch	sha1dcsum		crypto
 sha1dcsum_partialcoll	sha1dcsum_partialcoll	sha1collisiondetection	blackarch	sha1dcsum_partialcoll		crypto
@@ -4885,7 +4878,6 @@ thc-ssl-dos	thc-ssl-dos	thc-ssl-dos	blackarch	thc-ssl-dos -h		dos
 thcping6	thcping6	thc-ipv6	extra	thcping6		dos networking recon scanner spoof
 thcrut	thcrut	thcrut	blackarch	thcrut -h		fingerprint recon scanner
 thcsyn6	thcsyn6	thc-ipv6	extra	thcsyn6		dos networking recon scanner spoof
-the_cleaner.sh	the_cleaner.sh	secure-delete	blackarch	the_cleaner.sh -h		anti-forensic defensive
 thedorkbox	thedorkbox	thedorkbox	blackarch	thedorkbox		recon
 thefatrat	thefatrat	thefatrat	blackarch	thefatrat		automation exploitation
 thefuzz	thefuzz	thefuzz	blackarch	thefuzz -h		fuzzer
@@ -5253,7 +5245,7 @@ webxploiter	webxploiter	webxploiter	blackarch	webxploiter -h		exploitation fuzze
 weebdns	weebdns	weebdns	blackarch	weebdns -h		recon
 weeman	weeman	weeman	blackarch	weeman		social
 weevely	weevely	weevely	blackarch	weevely -h		backdoor webapp
-weirdaal	weirdaal	weirdaal	blackarch	weirdaal -h		fuzzer scanner webapp
+weirdaal	weirdaal	weirdaal	blackarch		/usr/share/weirdaal	fuzzer scanner webapp
 wep_keygen	wep_keygen	airpwn	blackarch	wep_keygen		wireless
 wepbuster	wepbuster	wepbuster	blackarch	wepbuster --help		wireless
 wesng	wesng	wesng	blackarch	wesng -h		exploitation windows

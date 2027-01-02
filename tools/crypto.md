@@ -1,6 +1,6 @@
 # crypto
 
-✅ 185 installed · ❌ 3 removed · [All the types](../README.md#tools-by-type)
+✅ 184 installed · ❌ 4 removed · [All the types](../README.md#tools-by-type)
 
 |Name|Version|Description|State|
 |---|---|---|---|
@@ -72,7 +72,7 @@
 |[haiti\_console](https://noraj.github.io/haiti/)|4.0.0.r114.g3d8bc5f-1|Hash type identifier (CLI \& lib). (a tool of haiti)|✅ Installed|
 |[hash-buster](https://github.com/UltimateHackers/Hash-Buster/)|50.befb02a-5|A python script which scraps online hash crackers to find cleartext of a hash.|✅ Installed|
 |[hash-extender](https://github.com/iagox86/hash_extender)|161.f00b1a0-1|A hash length extension attack tool.|✅ Installed|
-|[hash-extender-test](https://github.com/iagox86/hash_extender)|161.f00b1a0-1|A hash length extension attack tool. (a tool of hash-extender)|✅ Installed|
+|[hash-extender-test](https://github.com/iagox86/hash_extender)|161.f00b1a0-1|A hash length extension attack tool. (a tool of hash-extender)|❌ Removed: an internal test, and it crashes|
 |[hash-identifier](https://github.com/blackploit/hash-identifier)|6.0e08a97-6|Software to identify the different types of hashes used to encrypt data and especially passwords.|✅ Installed|
 |[hashcat-haiti](https://noraj.github.io/haiti/)|4.0.0.r114.g3d8bc5f-1|Hash type identifier (CLI \& lib). (a tool of haiti)|✅ Installed|
 |[hashcheck](https://github.com/Telefonica/HashCheck)|2.72b0c6e-8|Search for leaked passwords while maintaining a high level of privacy using the k-anonymity method.|✅ Installed|

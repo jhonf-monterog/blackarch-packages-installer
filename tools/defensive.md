@@ -1,6 +1,6 @@
 # defensive
 
-✅ 218 installed · ❌ 0 removed · [All the types](../README.md#tools-by-type)
+✅ 217 installed · ❌ 1 removed · [All the types](../README.md#tools-by-type)
 
 |Name|Version|Description|State|
 |---|---|---|---|
@@ -192,7 +192,7 @@
 |[suricatasc](https://suricata.io/download/)|6.0.20-1|An Open Source Next Generation Intrusion Detection and Prevention Engine. (a tool of suricata)|✅ Installed|
 |[tabi](https://github.com/ANSSI-FR/tabi)|13.068a406-4|BGP Hijack Detection.|✅ Installed|
 |[tfsec](https://github.com/aquasecurity/tfsec)|v0.63.1.r408.gb692c20b6-1|Security scanner for your Terraform code.|✅ Installed|
-|[the\_cleaner.sh](http://www.thc.org/)|1:1.b63d814-1|Secure file, disk, swap, memory erasure utilities. (a tool of secure-delete)|✅ Installed|
+|[the\_cleaner.sh](http://www.thc.org/)|1:1.b63d814-1|Secure file, disk, swap, memory erasure utilities. (a tool of secure-delete)|❌ Removed: wipes the temporary files and the history of the user as soon as it opens, without asking. Use srm|
 |[threat-finder](https://github.com/offseq/threat-finder)|0.5.0.r0.g4a5d8d3-1|Runtime vulnerability scanner that finds CVEs in running services and ranks them by network exposure.|✅ Installed|
 |[threatspec](https://github.com/threatspec/threatspec)|0.5.0-9|Project to integrate threat modelling into development process.|✅ Installed|
 |[tor-autocircuit](http://www.thesprawl.org/projects/tor-autocircuit/)|0.2-8|Tor Autocircuit was developed to give users a finer control over Tor circuit creation. The tool exposes the functionality of TorCtl library which allows its users to control circuit length, speed, geolocation, and other parameters.|✅ Installed|
