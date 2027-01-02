@@ -9,6 +9,9 @@ import sys
 from config import LIB, MOUNT_SETS, MOUNTS
 from fixes import FIXED
 
+# the numbers that the users and the groups of people start at (UID_MIN and GID_MIN of login.defs)
+PEOPLE = 1000
+
 
 class Layer:
     """Runs commands on top of the system, with the environment as the layer that takes what they
@@ -42,6 +45,19 @@ class Layer:
         shutil.rmtree(self.work, ignore_errors=True)
 
 
+def take_from_people(root):
+    """What an install script or a fix left as a person's becomes root's: an archive says who made
+    it, with a number that here can be the one of a user, who could then change what everyone
+    runs. What a package gives to an account of the system stays as it is."""
+    for top in MOUNTS:
+        for dirpath, dirnames, filenames in os.walk(os.path.join(root, top)):
+            for name in dirnames + filenames:
+                path = os.path.join(dirpath, name)
+                st = os.lstat(path)
+                if st.st_uid >= PEOPLE or st.st_gid >= PEOPLE:
+                    os.lchown(path, 0 if st.st_uid >= PEOPLE else -1, 0 if st.st_gid >= PEOPLE else -1)
+
+
 def run_scripts(tmp, pkg, pkgs):
     """Runs the post_install of each package. Some create a virtualenv in /usr/share/TOOL and
     install its libraries there with pip, others print instructions. Then, the fixes, with the
@@ -65,6 +81,7 @@ def run_scripts(tmp, pkg, pkgs):
             print(f"==> ERROR: what {p} needs could not be installed", file=sys.stderr)
             break
     layer.clean()
+    take_from_people(root)
     for d in MOUNTS:
         with contextlib.suppress(OSError):
             os.rmdir(os.path.join(root, d))  # only if it stayed empty
