@@ -19,17 +19,24 @@ def note(text):
     print(f"\033[1;33m==>\033[0m {text}", file=sys.stderr)
 
 
+def recent(stamp):
+    return os.path.exists(stamp) and time.time() - os.path.getmtime(stamp) < 600
+
+
 def user_db():
     """The databases of the user, up to date with the mirrors, or None without network. Scripts
-    can open a tool many times in a row: the mirrors are asked every 10 minutes."""
+    can open a tool many times in a row: the mirrors are asked every 10 minutes, also when they
+    do not answer (without network, each tool would wait for them before it opens)."""
     db = os.path.join(os.environ.get("XDG_CACHE_HOME") or os.path.expanduser("~/.cache"), "blackarch-apps/db")
-    stamp = os.path.join(db, "checked")
-    if not (os.path.exists(stamp) and time.time() - os.path.getmtime(stamp) < 600):
-        if not sync(db, 15):
-            return None
-        with open(stamp, "w", encoding="utf-8"):
-            pass
-    return db
+    checked, failed = os.path.join(db, "checked"), os.path.join(db, "failed")
+    if recent(checked):
+        return db
+    if recent(failed):
+        return None
+    found = sync(db, 15)
+    with open(checked if found else failed, "w", encoding="utf-8"):
+        pass
+    return db if found else None
 
 
 def latest_versions(db):
