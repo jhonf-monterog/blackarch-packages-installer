@@ -49,6 +49,7 @@ class Repos:
         self.pkgs = {}
         self.providers = collections.defaultdict(list)
         self._closures = {}
+        self.installed = set(subprocess.run(["pacman", "-Qq"], capture_output=True, text=True).stdout.split())
         for repo in pacman_conf("--repo-list").split():
             path = f"{dbpath}/sync/{repo}.db"
             if not os.path.exists(path):
@@ -89,11 +90,11 @@ class Repos:
         return out
 
     def resolve(self, dep):
+        """The package that gives DEP: an installed one if there is one, as pacman does (with
+        pipewire-jack installed, what needs jack does not ask for jack2, which it conflicts with)."""
         name = dep_name(dep)
-        if name in self.pkgs:
-            return name
-        prov = self.providers.get(name)
-        return prov[0] if prov else None
+        found = ([name] if name in self.pkgs else []) + self.providers.get(name, [])
+        return next((p for p in found if p in self.installed), found[0] if found else None)
 
     def deps(self, name):
         return [d for d in (self.resolve(x) for x in self.pkgs[name]["depends"]) if d]
