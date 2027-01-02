@@ -6,6 +6,7 @@ import subprocess
 import sys
 
 from config import MOUNT_SETS, MOUNTS
+from copies import user_copies
 from fallback import env_vars
 from state import env_dir
 
@@ -21,24 +22,10 @@ def writes_dirs(pkg):
 
 
 def user_binds(pkg, root, own, shown):
-    """For a user: their own copy of what the package lets anyone write. (Without
-    root, overlayfs cannot copy root's files up into a layer of the user's.)"""
-    try:
-        with open(os.path.join(env_dir(pkg), "world-writable.txt"), encoding="utf-8") as f:
-            paths = [line.rstrip("\n") for line in f if line.strip()]
-    except OSError:
-        paths = []
+    """For a user: their own copy in the place of what the package lets anyone write."""
     args = []
-    for p in paths:
-        mine = os.path.join(own, "copies") + p
-        if not os.path.lexists(mine):
-            src = next((w + "/upper" + p for w in reversed(shown) if os.path.lexists(w + "/upper" + p)), root + p)
-            os.makedirs(os.path.dirname(mine), exist_ok=True)
-            if os.path.isdir(src):
-                shutil.copytree(src, mine, symlinks=True)
-            else:
-                shutil.copy2(src, mine)
-        args += ["--bind", mine, p]
+    for mine, path in user_copies(pkg, root, own, shown):
+        args += ["--bind", mine, path]
     return args
 
 
