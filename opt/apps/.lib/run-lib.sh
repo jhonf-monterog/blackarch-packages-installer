@@ -40,8 +40,12 @@ esac
 msg() { printf '\033[1;32m==>\033[0m \033[1m%s\033[0m\n' "$*" >&2; }
 warn() { printf '\033[1;33m==>\033[0m %s\n' "$*" >&2; }
 
-# no terminal (a keyboard shortcut or a launcher): open a urxvt
-if [ ! -t 0 ] && [ -n "${DISPLAY:-}" ] && command -v urxvt >/dev/null 2>&1; then
+# no terminal at all (a keyboard shortcut or a launcher): open a urxvt. With a pipe or a file in
+# the place of the keyboard ("cat urls.txt | TOOL"), it is still in its terminal. And with a
+# pipe and no terminal, a program reads what it says (another tool, a script, "ssh -X HOST TOOL")
+in_terminal() { [ -t 0 ] || [ -t 1 ] || [ -t 2 ] || (: < /dev/tty) 2>/dev/null; }
+in_pipe() { [ -p /dev/stdin ] || [ -p /dev/stdout ]; }
+if ! in_terminal && ! in_pipe && [ -n "${DISPLAY:-}" ] && command -v urxvt >/dev/null 2>&1; then
   exec urxvt -title "$TOOL" -e "$0" --menu "$@"
 fi
 
