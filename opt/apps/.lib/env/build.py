@@ -10,6 +10,7 @@ from config import DB, FORMAT, MOUNTS
 from fallback import write_fallback_bin, write_sitecustomize
 from fixes import fixes_id
 from layer import run_scripts
+from place import recover, replace
 from plan import Plan
 from repos import Repos, pacman_conf, sync
 from shims import make_shims
@@ -127,16 +128,6 @@ def world_writable(root):
     return out
 
 
-def replace(tmp, final):
-    """The new environment in the place of the old one."""
-    if os.path.exists(final):
-        # what the tool wrote as root (logs, settings) stays, as with a pacman upgrade
-        if os.path.isdir(os.path.join(final, "writes")):
-            os.rename(os.path.join(final, "writes"), os.path.join(tmp, "writes"))
-        shutil.rmtree(final)
-    os.rename(tmp, final)
-
-
 def build(pkg, tmp):
     """Builds the environment in TMP and, when it is complete, puts it in its place."""
     plan = plan_of(pkg)
@@ -170,6 +161,7 @@ def prepare(pkg):
     """Creates or rebuilds the environment of PKG. If something fails, the old one stays."""
     tmp = env_dir(pkg) + f".new-{os.getpid()}"
     try:
+        recover(pkg)
         build(pkg, tmp)
     except NotBuilt as failure:
         if str(failure):

@@ -6,6 +6,7 @@ import time
 
 from config import DB, ENVS
 from fixes import FIXED
+from place import LEFTOVER, recover
 from plan import Plan
 from repos import Repos, sync
 from state import env_dir, is_current, lacks, missing_libs, read_meta, short_version, versions_in
@@ -109,8 +110,9 @@ def outdated():
         print("The mirrors could not be reached (see /etc/pacman.d/mirrorlist)", file=sys.stderr)
         return 1
     repos = Repos(DB)
+    recover()
     try:
-        pkgs = sorted(p for p in os.listdir(ENVS) if read_meta(p) is not None)
+        pkgs = sorted(p for p in os.listdir(ENVS) if read_meta(p) is not None and not LEFTOVER.fullmatch(p))
     except OSError:
         pkgs = []
     for pkg in pkgs:
