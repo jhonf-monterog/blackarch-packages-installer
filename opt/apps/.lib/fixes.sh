@@ -69,13 +69,18 @@ download() {
   sha256sum --check --quiet <<< "$2  $3"
 }
 
+# the files of an archive. They are root's: an archive says who made it, with a number that can
+# be the one of a user of this system, who could then change what stays in the environment:
+#   unpack FILE DIRECTORY [WHAT AND OPTIONS OF BSDTAR...]
+unpack() { bsdtar --extract --no-same-owner --file "$1" --directory "$2" "${@:3}"; }
+
 # libraries of an old version of an Arch package, which a program built with it still needs:
 #   archive PACKAGE-VERSION-ARCHITECTURE SHA256 [EXTENSION] [FILES]
 # Only its lib*.so.VERSION go in: the ones of the system have another version and stay
 archive() {
   local file="$1.pkg.tar.${3:-zst}" name="${1%-*-*-*}"
   download "https://archive.archlinux.org/packages/${name:0:1}/$name/$file" "$2" "/tmp/$file"
-  bsdtar --extract --file "/tmp/$file" --directory / --include "${4:-usr/lib/lib*.so.*}"
+  unpack "/tmp/$file" / --include "${4:-usr/lib/lib*.so.*}"
   rm "/tmp/$file"
 }
 

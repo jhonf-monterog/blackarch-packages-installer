@@ -1,7 +1,7 @@
 # cmedb opens the nxcdb of NetExec, which its package does not have: the one of its source
 download https://codeload.github.com/Pennyw0rth/NetExec/tar.gz/4702580 \
   ae0cd46923c087ec4e21fea0123016ac58f04db53ef41f25525bf0e1f5a67b28 /tmp/netexec.tar.gz
-bsdtar --extract --file /tmp/netexec.tar.gz --directory /opt
+unpack /tmp/netexec.tar.gz /opt
 rm /tmp/netexec.tar.gz
 old_venv /opt/NetExec-4702580 3.13 2026-12-01 sqlalchemy termcolor terminaltables3 rich requests argcomplete impacket dploot minikerberos asn1crypto pycryptodomex
 launch nxcdb /opt/NetExec-4702580 PYTHONPATH=/opt/NetExec-4702580 venv/bin/python nxc/nxcdb.py

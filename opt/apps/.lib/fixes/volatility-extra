@@ -1,7 +1,7 @@
 # the program that uses these plugins is no longer in Arch
 download https://github.com/volatilityfoundation/volatility/archive/refs/tags/2.6.1.tar.gz a8dfdbdb2aaa0885387b709b821bb8250e698086fb32015bc2896ea55f359058 /tmp/volatility.tar.gz
 mkdir /usr/share/volatility
-bsdtar --extract --file /tmp/volatility.tar.gz --directory /usr/share/volatility --strip-components 1
+unpack /tmp/volatility.tar.gz /usr/share/volatility --strip-components 1
 launch volatility / python2 /usr/share/volatility/vol.py
 cd /usr/share/volatility-extra
 # without this, Python 2 does not see the folders of plugins

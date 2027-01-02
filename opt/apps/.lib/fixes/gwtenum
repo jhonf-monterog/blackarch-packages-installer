@@ -1,6 +1,6 @@
 # gwtfuzzer reads the logs of Burp with a library of the same authors, which its package does not have
 download https://codeload.github.com/GDSSecurity/burpee/tar.gz/8fc38ec \
   4ba598cb044727d8f30bf568698b15535592c07c18683b6ee9f3ec429658d630 /tmp/burpee.tar.gz
-bsdtar --extract --file /tmp/burpee.tar.gz --directory /usr/share/gwtenum/gwtparse --strip-components 1 '*/gds'
+unpack /tmp/burpee.tar.gz /usr/share/gwtenum/gwtparse --strip-components 1 '*/gds'
 rm /tmp/burpee.tar.gz
 launch gwtfuzzer /usr/share/gwtenum/gwtfuzzer PYTHONPATH=/usr/share/gwtenum/gwtparse python2 gwtfuzzer.py
