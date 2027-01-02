@@ -26,13 +26,15 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 . "$SCRIPT_DIR/steps/packages.sh"
 . "$SCRIPT_DIR/steps/machine.sh"
 
-# the first [core] mirror
+# one of the first [core] mirrors answers: when one does not, pacman goes on to the next
 check_network() {
-  local mirror
-  mirror="$(pacman-conf --repo core Server 2>/dev/null | head -1)"
-  if [ -n "$mirror" ] && ! curl -fsS --connect-timeout 15 -o /dev/null "$mirror/core.db" 2>/dev/null; then
-    die "Cannot reach the mirror $mirror (check the network and /etc/pacman.d/mirrorlist)"
-  fi
+  local mirror mirrors
+  mapfile -t mirrors < <(pacman-conf --repo core Server 2>/dev/null | head -n 5)
+  [ ${#mirrors[@]} -gt 0 ] || return 0
+  for mirror in "${mirrors[@]}"; do
+    if curl -fsS --connect-timeout 10 --max-time 30 -o /dev/null "$mirror/core.db" 2>/dev/null; then return 0; fi
+  done
+  die "Cannot reach the mirrors (the first one is ${mirrors[0]}): check the network and /etc/pacman.d/mirrorlist"
 }
 
 read_packages "$SCRIPT_DIR/packages.conf"
